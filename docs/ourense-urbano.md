@@ -20,7 +20,6 @@ O ficheiro `app/src/main/assets/ourense/urban-routes.json` contén secuencias of
 
 | Liña | Ida | Volta | Tipo |
 |---|---:|---:|---|
-|---|---:|---:|---|
 | L1 | 21 | 20 | Diúrna |
 | L2 | 22 | 21 | Diúrna |
 | L3 | 50 | 50 | Diúrna |
