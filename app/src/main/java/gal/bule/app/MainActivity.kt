@@ -200,37 +200,37 @@ private fun UrbanLineDetail(
                 verticalArrangement = Arrangement.spacedBy(12.dp)
             ) {
                 if (route.serviceTrips.isNotEmpty()) {
-                item {
-                    Text(
-                        "Saídas publicadas · laborables",
-                        color = BuleRed,
-                        fontWeight = FontWeight.Bold,
-                        fontSize = 18.sp,
-                        modifier = Modifier.padding(top = 12.dp)
-                    )
-                    Text(
-                        "A hora corresponde á expedición indicada, non ao paso por cada parada. Non hai aquí horarios de fin de semana ou festivos.",
-                        color = Color.Gray,
-                        fontSize = 12.sp,
-                        modifier = Modifier.padding(vertical = 6.dp)
-                    )
-                }
-                items(route.serviceTrips, key = { it.id }) { trip ->
-                    Row(
-                        modifier = Modifier.fillMaxWidth().padding(vertical = 7.dp),
-                        verticalAlignment = Alignment.Top,
-                        horizontalArrangement = Arrangement.spacedBy(14.dp)
-                    ) {
+                    item {
                         Text(
-                            trip.departureTime,
+                            "Saídas publicadas · laborables",
                             color = BuleRed,
                             fontWeight = FontWeight.Bold,
-                            fontSize = 17.sp
+                            fontSize = 18.sp,
+                            modifier = Modifier.padding(top = 12.dp)
                         )
-                        Text(trip.pattern, color = BuleInk, fontSize = 14.sp)
+                        Text(
+                            "A hora corresponde á expedición indicada, non ao paso por cada parada. Non hai aquí horarios de fin de semana ou festivos.",
+                            color = Color.Gray,
+                            fontSize = 12.sp,
+                            modifier = Modifier.padding(vertical = 6.dp)
+                        )
+                    }
+                    items(route.serviceTrips, key = { it.id }) { trip ->
+                        Row(
+                            modifier = Modifier.fillMaxWidth().padding(vertical = 7.dp),
+                            verticalAlignment = Alignment.Top,
+                            horizontalArrangement = Arrangement.spacedBy(14.dp)
+                        ) {
+                            Text(
+                                trip.departureTime,
+                                color = BuleRed,
+                                fontWeight = FontWeight.Bold,
+                                fontSize = 17.sp
+                            )
+                            Text(trip.pattern, color = BuleInk, fontSize = 14.sp)
+                        }
                     }
                 }
-            }
             route.directions.forEach { direction ->
                     item(key = "${route.lineId}-${direction.id}-header") {
                         Column(modifier = Modifier.fillMaxWidth().padding(top = 12.dp)) {
