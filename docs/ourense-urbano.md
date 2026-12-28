@@ -41,7 +41,7 @@ As secuencias proceden das fichas dinámicas oficiais de Avanza consultadas o 28
 
 As liñas 14A e 14B son servizos nocturnos Moucho Bus e non deben tratarse como liñas diúrnas. A ficha da L5 mostraba un aviso de desvío por obras na estrada do Seminario cando se consultou: a secuencia importada reflicte ese itinerario publicado e debe revisarse antes de presentala como percorrido normal. A ficha dinámica actual da liña 3 publica unha secuencia de ida e outra de volta, xa importadas. A L12 está modelada como expedicións e patróns separados, non como unha única ruta lineal.
 
-As fichas poden cambiar por avisos e desvíos temporais. A L12 tiña avisos especiais de Nadal e desvíos para o 31-12-2026 na consulta do 28-12-2026; son información temporal e non deben conservarse como avisos activos despois da súa data. Antes de publicar unha versión estable hai que volver contrastar cada secuencia e documentar os avisos activos.
+As fichas poden cambiar por avisos e desvíos temporais. A L12 tiña un aviso de desvíos para o 31-12-2026 na consulta do 28-12-2026. A aplicación oculta automaticamente este aviso a partir do 01-01-2027 mediante a súa data de caducidade. Antes de publicar unha versión estable hai que volver contrastar cada secuencia e documentar os avisos activos.
 
 ## Horarios
 

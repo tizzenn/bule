@@ -57,6 +57,7 @@ class UrbanRouteCatalogTest {
 
         assertEquals("night_moucho_bus", route.serviceType)
         assertEquals("Diversion temporal", route.temporaryNotice)
+        assertEquals("2026-12-31", route.temporaryNoticeExpiresAt)
     }
 
     @Test

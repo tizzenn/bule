@@ -3,6 +3,7 @@ package gal.bule.app
 import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
+import java.time.LocalDate
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.setContent
@@ -178,8 +179,12 @@ private fun UrbanLineDetail(
             if (route.serviceType == "night_moucho_bus") {
                 Text("Servizo nocturno · Moucho Bus", color = BuleRed, fontWeight = FontWeight.Bold, fontSize = 13.sp)
             }
-            route.temporaryNotice?.let { notice ->
-                Text(notice, color = Color(0xFF8A4B08), fontSize = 12.sp, modifier = Modifier.padding(vertical = 6.dp))
+            val noticeExpiry = route.temporaryNoticeExpiresAt?.let { runCatching { LocalDate.parse(it) }.getOrNull() }
+            val noticeIsCurrent = noticeExpiry == null || !LocalDate.now().isAfter(noticeExpiry)
+            if (noticeIsCurrent) {
+                route.temporaryNotice?.let { notice ->
+                    Text(notice, color = Color(0xFF8A4B08), fontSize = 12.sp, modifier = Modifier.padding(vertical = 6.dp))
+                }
             }
             Spacer(Modifier.height(8.dp))
             if (route.directions.isNotEmpty()) {

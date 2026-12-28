@@ -12,7 +12,7 @@
     "Están importados os percorridos das liñas 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14A, 14B e 16.",
     "As liñas 14A e 14B son servizos nocturnos Moucho Bus; non deben confundirse coas liñas diúrnas.",
     "As secuencias indican a orde das paradas publicada pola fonte; non inclúen coordenadas nin tempos de paso.",
-    "Non se importan horarios nesta versión: os extractos dispoñibles non permiten confirmar un calendario completo e vixente.",
+    "Non se importan aínda os horarios completos de todas as liñas: só están incorporadas as 32 expedicións laborables da L12; faltan os calendarios completos e contrastados do resto de servizos.",
     "A liña 5 inclúe a secuencia publicada cun aviso de desvío por obras; comprobar a súa vixencia antes de presentar o percorrido como normal.",
     "A liña 3 incorpora o percorrido publicado actualmente en ida e volta; revisar os avisos temporais da ficha antes de cada versión.",
     "A liña 12 incorpora 32 expedicións laborables publicadas; non hai aínda calendario de sábados, domingos ou festivos nin tempos de paso por paradas."
@@ -1510,7 +1510,8 @@
           "pattern": "Mende · Xoan XXIII (Abanca)"
         }
       ],
-      "temporary_notice": "Avisos consultados o 28-12-2026: horarios especiais de Noiteboa/Noitevella; o 31-12-2026 hai desvíos por San Silvestre desde as 15:00 e pola festa de fin de ano desde as 18:00. Revisar a ficha oficial antes de viaxar; avisos caducan tras esas datas."
+      "temporary_notice": "O 31-12-2026 hai desvíos por San Silvestre desde as 15:00 e pola festa de fin de ano desde as 18:00. Revisar a ficha oficial antes de viaxar.",
+      "temporary_notice_expires_at": "2026-12-31"
     }
   ]
 }
