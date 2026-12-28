@@ -17,8 +17,8 @@ class UrbanLineCatalogTest {
                 "retrieved_at": "2026-12-28"
               },
               "lines": [
-                {"id": "L1", "code": "1", "name": "6º Instituto - Berrocás"},
-                {"id": "L14A", "code": "14A", "name": "Valdorregueiro - Universidade Laboral (Cuña)"}
+                {"id": "L1", "code": "1", "name": "6º Instituto - Berrocás", "source_url": "https://example.org/1"},
+                {"id": "L14A", "code": "14A", "name": "Valdorregueiro - Universidade Laboral (Cuña)", "source_url": "https://example.org/14a"}
               ]
             }
         """.trimIndent()
@@ -38,8 +38,8 @@ class UrbanLineCatalogTest {
               "dataset_status": "catalogue_only",
               "source": {"name": "test", "url": "https://example.org", "retrieved_at": "2026-12-28"},
               "lines": [
-                {"id": "L1", "code": "1", "name": "A"},
-                {"id": "L1", "code": "2", "name": "B"}
+                {"id": "L1", "code": "1", "name": "A", "source_url": "https://example.org/a"},
+                {"id": "L1", "code": "2", "name": "B", "source_url": "https://example.org/b"}
               ]
             }
         """.trimIndent()
