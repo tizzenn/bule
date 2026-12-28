@@ -1,0 +1,54 @@
+package gal.bule.app.data.urban
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNotNull
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertThrows
+import org.junit.Test
+
+class UrbanRouteCatalogTest {
+    private val fixture = """
+        {
+          "dataset_id": "ourense-urban-routes",
+          "dataset_status": "partial_routes_no_timetables",
+          "source": {"name": "Avanza Ourense", "retrieved_at": "2026-12-28"},
+          "lines": [
+            {
+              "line_id": "L7",
+              "source_url": "https://example.org/l7",
+              "directions": [
+                {"id": "outbound", "label": "Ida", "origin": "Cudeiro", "destination": "Valenzá", "stops": ["Cudeiro", "Valenzá"]},
+                {"id": "inbound", "label": "Volta", "origin": "Valenzá", "destination": "Cudeiro", "stops": ["Valenzá", "Cudeiro"]}
+              ]
+            }
+          ]
+        }
+    """.trimIndent()
+
+    @Test
+    fun parsesDirectionsAndOrderedStops() {
+        val catalog = UrbanRouteCatalog.parse(fixture)
+        val route = catalog.routeFor("L7")
+
+        assertNotNull(route)
+        assertEquals(2, route!!.directions.size)
+        assertEquals(listOf("Cudeiro", "Valenzá"), route.directions[0].stops)
+        assertNull(catalog.routeFor("L16"))
+    }
+
+    @Test
+    fun rejectsDuplicateDirectionIds() {
+        val duplicate = fixture.replace("\"id\": \"inbound\"", "\"id\": \"outbound\"")
+        assertThrows(IllegalArgumentException::class.java) {
+            UrbanRouteCatalog.parse(duplicate)
+        }
+    }
+
+    @Test
+    fun rejectsBlankStopNames() {
+        val invalid = fixture.replace("\"Cudeiro\", \"Valenzá\"", "\"Cudeiro\", \"\"")
+        assertThrows(IllegalArgumentException::class.java) {
+            UrbanRouteCatalog.parse(invalid)
+        }
+    }
+}
