@@ -2126,7 +2126,7 @@
           "id": "outbound",
           "label": "Ida",
           "origin": "Santa Cruz",
-          "destination": "Aparcamiento Hotel Auriense",
+          "destination": "Hotel Auriense",
           "stops": [
             "SANTA CRUZ",
             "ESTRADA VIGO Nº 30",
@@ -2178,16 +2178,18 @@
             "BEMPOSTA",
             "RUA CUMIAL Nº 20",
             "RUA DA RÁBEDA S/N",
+            "RÚA DA RÁBEDA S/N",
             "APARCAMIENTO HOTEL AURIENSE"
           ]
         },
         {
           "id": "inbound",
           "label": "Volta",
-          "origin": "Aparcamiento Hotel Auriense",
+          "origin": "Hotel Auriense",
           "destination": "Santa Cruz",
           "stops": [
             "APARCAMIENTO HOTEL AURINSE",
+            "RÚA DA RÁBEDA S/N",
             "RUA DO CUMIAL",
             "RUA CUMIAL Nº 20",
             "BEMPOSTA",
@@ -3000,7 +3002,7 @@
       ],
       "service_schedule_source_url": "https://ourense.avanzagrupo.com/documents/d/ourense/l3#page=2",
       "service_schedule_retrieved_at": "2026-12-28",
-      "service_schedule_note": "A ficha dinámica oficial consultada o 28-12-2026 confirma 32 saídas laborables por sentido e os tipos de día laborables, sábados e domingos/festivos. Os horarios completos importados proceden do folleto oficial descargable; a saída das 22:10 en laborables só chega ata Xardín do Posío. Verificar de novo o folleto e a ficha antes dunha versión estable.",
+      "service_schedule_note": "A ficha dinámica oficial consultada o 28-12-2026 lista 50 paradas por sentido, pero non inclúe Rúa da Rábeda s/n. O aviso municipal do 25-05-2026 confirma expresamente esa nova parada en ambos sentidos, polo que os datos combinan a secuencia dinámica e a parada adicional do aviso (51 elementos por sentido). A ficha dinámica confirma 32 saídas laborables por sentido e os tipos de día laborables, sábados e domingos/festivos. Os horarios completos importados proceden do folleto oficial descargable; a saída das 22:10 en laborables só chega ata Xardín do Posío. Verificar esta discrepancia e a vixencia do folleto antes dunha versión estable.",
       "route_notice": "Desde o 01-06-2026 a liña amplía o percorrido pola Rúa da Rábeda ata o Hotel Auriense; engádese a parada Rúa da Rábeda s/n e anúlanse Alto do Cumial (Panadería) e Cumial (Mesón).",
       "route_notice_source_url": "https://ourense.avanzagrupo.com/gl/avisos?alerta=aviso016",
       "route_notice_date": "2026-05-25"

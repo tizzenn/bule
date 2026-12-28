@@ -22,7 +22,7 @@ O ficheiro `app/src/main/assets/ourense/urban-routes.json` contén 15 liñas con
 |---|---:|---:|---|
 | L1 | 21 | 20 | Diúrna |
 | L2 | 22 | 21 | Diúrna |
-| L3 | 50 | 50 | Diúrna |
+| L3 | 51 | 51 | Diúrna · aviso municipal engade parada que non figura na lista dinámica |
 | L4 | 33 | 35 | Diúrna |
 | L5 | 37 | 35 | Diúrna · desvío por obras publicado |
 | L6 | 39 | 33 | Diúrna |
@@ -37,7 +37,7 @@ O ficheiro `app/src/main/assets/ourense/urban-routes.json` contén 15 liñas con
 | L14B | 19 | 18 | Nocturna · Moucho Bus |
 | L16 | 30 | 31 | Diúrna |
 
-As secuencias proceden das fichas dinámicas oficiais de Avanza consultadas o 28-12-2026, complementadas para a L3 co aviso municipal do 25-05-2026 que amplía o percorrido pola Rúa da Rábeda ata o Hotel Auriense. A L3 incorpora tamén os horarios por tipo de día do folleto oficial (32 saídas por sentido en laborables, 19 en sábados e 12 en domingos/festivos). A ficha dinámica oficial consultada o 28-12-2026 confirma 50 paradas por sentido e 32 saídas laborables por sentido. A saída laborable das 22:10 só chega ata Xardín do Posío. Non hai coordenadas nin tempos de paso por parada neste conxunto de datos. Para a L12 incorpóranse as 32 saídas laborables e a descrición do seu patrón; non se presenta como un itinerario continuo nin se extrapolan horarios a sábados, domingos ou festivos.
+As secuencias proceden das fichas dinámicas oficiais de Avanza consultadas o 28-12-2026, complementadas para a L3 co aviso municipal do 25-05-2026 que amplía o percorrido pola Rúa da Rábeda ata o Hotel Auriense. A L3 incorpora tamén os horarios por tipo de día do folleto oficial (32 saídas por sentido en laborables, 19 en sábados e 12 en domingos/festivos). A ficha dinámica oficial consultada o 28-12-2026 lista 50 paradas por sentido, pero non inclúe Rúa da Rábeda s/n. O aviso municipal do 25-05-2026 confirma expresamente esa nova parada en ambos sentidos; Bule conserva esa parada adicional e, polo tanto, modela 51 elementos por sentido. A discrepancia queda documentada e require aclaración con Avanza. A saída laborable das 22:10 só chega ata Xardín do Posío. Non hai coordenadas nin tempos de paso por parada neste conxunto de datos. Para a L12 incorpóranse as 32 saídas laborables e a descrición do seu patrón; non se presenta como un itinerario continuo nin se extrapolan horarios a sábados, domingos ou festivos.
 
 As liñas 14A e 14B son servizos nocturnos Moucho Bus e non deben tratarse como liñas diúrnas. A ficha da L5 mostraba un aviso de desvío por obras na estrada do Seminario cando se consultou: a secuencia importada reflicte ese itinerario publicado e debe revisarse antes de presentala como percorrido normal. A ficha dinámica actual da liña 3 publica 50 paradas por sentido; a secuencia foi sincronizada co listado dinámico, incluíndo a ampliación municipal pola Rúa da Rábeda e as dúas paradas anuladas. A L12 está modelada como expedicións e patróns separados, non como unha única ruta lineal.
 
@@ -71,11 +71,11 @@ mOUbil empregarase como contraste e posible fonte complementaria cando se confir
 - [x] 32 expedicións laborables da L12 con patróns separados e sen inventar unha ruta única.
 - [ ] Revisar e documentar as condicións de reutilización dos datos de Avanza.
 - [ ] Contrastar os percorridos importados cos avisos e co Concello/mOUbil.
-- [x] Resolver a discrepancia do listado de paradas da L3: 50 paradas por sentido segundo a ficha dinámica oficial; manter a saída parcial das 22:10 diferenciada.
+- [ ] Resolver coa operadora a discrepancia L3: a ficha dinámica lista 50 paradas por sentido, pero o aviso municipal engade Rúa da Rábeda s/n en ambos sentidos (51 elementos no modelo).
 - [ ] Completar o calendario da L12 para sábados, domingos e festivos e contrastar a validez dos patróns.
 - [ ] Aclarar se existe a liña 15 e obter o seu percorrido se corresponde.
 - [x] Importar horarios da L2 por tipo de día desde o folleto oficial de abril de 2026; pendente de nova validación antes dunha versión estable.
-- [x] Importar horarios da L3 por tipo de día e sincronizar as 50 paradas de cada sentido coa ficha dinámica oficial; revisar a vixencia do folleto antes dunha versión estable.
+- [x] Importar horarios da L3 por tipo de día e incorporar as 50 paradas listadas na ficha dinámica e a parada Rúa da Rábeda s/n do aviso municipal (51 elementos por sentido; discrepancia pendente); revisar a vixencia do folleto antes dunha versión estable.
 - [ ] Importar expedicións completas e actuais das outras liñas por tipo de día.
 - [ ] Incorporar avisos e resolver cambios temporais.
 - [ ] Engadir coordenadas, mapa, busca de paradas e planificación de viaxes.
