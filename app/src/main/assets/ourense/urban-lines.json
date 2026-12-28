@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "dataset_id": "ourense-urban-lines",
+  "area": "Ourense",
+  "transport_mode": "urban_bus",
+  "source": {
+    "name": "Avanza Ourense",
+    "url": "https://ourense.avanzagrupo.com/gl/inicio",
+    "retrieved_at": "2026-12-28",
+    "license_status": "pending_review"
+  },
+  "dataset_status": "catalogue_only",
+  "limitations": [
+    "Este catálogo identifica liñas e denominacións; non inclúe aínda paradas, secuencias de percorrido nin expedicións horarias.",
+    "Non presentar como horarios nin como cobertura completa validada ata contrastar cada ficha e os avisos."
+  ],
+  "lines": [
+    {
+      "id": "L1",
+      "code": "1",
+      "name": "6º Instituto - Berrocás"
+    },
+    {
+      "id": "L2",
+      "code": "2",
+      "name": "Covadonga - Berrocás"
+    },
+    {
+      "id": "L3",
+      "code": "3",
+      "name": "Santa Cruz - Cumial"
+    },
+    {
+      "id": "L4",
+      "code": "4",
+      "name": "Eirasvedras - Seixalbo"
+    },
+    {
+      "id": "L5",
+      "code": "5",
+      "name": "Reza - Ceboliño"
+    },
+    {
+      "id": "L6",
+      "code": "6",
+      "name": "Antiga Estación de Autobuses - Curuxeiras"
+    },
+    {
+      "id": "L7",
+      "code": "7",
+      "name": "Cudeiro - A Valenzá"
+    },
+    {
+      "id": "L8",
+      "code": "8",
+      "name": "Alameda - Milagrosa - Residencia"
+    },
+    {
+      "id": "L9",
+      "code": "9",
+      "name": "Chavasqueira - Parque San Lázaro - Cemiterio Velle"
+    },
+    {
+      "id": "L10",
+      "code": "10",
+      "name": "Cabeza de Vaca - Velle"
+    },
+    {
+      "id": "L11",
+      "code": "11",
+      "name": "Cementerio Santa Mariña - O Viso"
+    },
+    {
+      "id": "L12",
+      "code": "12",
+      "name": "Fechos - Fonsillón - Rabo de Galo - Mende"
+    },
+    {
+      "id": "L13",
+      "code": "13",
+      "name": "Universidad Laboral (Cuña) - Palmés"
+    },
+    {
+      "id": "L14A",
+      "code": "14A",
+      "name": "Valdorregueiro - Universidade Laboral (Cuña)"
+    },
+    {
+      "id": "L14B",
+      "code": "14B",
+      "name": "Antiga Estación Autobús - Berrocás"
+    },
+    {
+      "id": "L16",
+      "code": "16",
+      "name": "Mende - Campus - Residencia - Polvorín"
+    }
+  ]
+}
