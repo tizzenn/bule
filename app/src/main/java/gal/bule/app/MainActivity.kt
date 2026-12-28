@@ -67,7 +67,7 @@ private fun BuleHome(lines: List<OfficialUrbanLine>) {
             Spacer(Modifier.height(22.dp))
             Text("Ourense urbano", color = BuleInk, fontSize = 22.sp, fontWeight = FontWeight.Bold)
             Text(
-                "${lines.size} liñas no catálogo oficial de Avanza",
+                "${lines.size} fichas visibles na web de Avanza",
                 color = Color.DarkGray,
                 fontSize = 14.sp
             )
@@ -82,7 +82,7 @@ private fun BuleHome(lines: List<OfficialUrbanLine>) {
             }
             Spacer(Modifier.height(10.dp))
             Text(
-                "Catálogo de liñas incorporado. Percorridos detallados, paradas e horarios: en proceso de importación e contraste.",
+                "A axuda de Avanza cita 18 servizos e unha liña 15 que non aparece no selector actual. Percorridos, paradas e horarios están en proceso de importación e contraste.",
                 color = Color.Gray,
                 fontSize = 12.sp
             )
