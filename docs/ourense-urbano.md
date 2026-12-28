@@ -49,6 +49,37 @@ A L2 incorpora as saídas completas de laborables, sábados e domingos/festivos 
 
 O modelo conserva por separado laborables, sábados e domingos/festivos, así como a dirección asociada a cada saída. Cómpre revisar o folleto de abril de 2026 fronte ás fichas dinámicas antes dunha publicación estable e actualizar os datos cando Avanza modifique os calendarios.
 
+## Investigación GTFS e consultas por parada (28-12-2026)
+
+A documentación técnica de [APIs Transporte Público Galicia](https://tpgalicia.codeberg.page/urban/ourense/) identifica estas fontes:
+
+### GTFS estático
+
+- Feed publicado por Avanza: [gtfs-urbano-ourense.zip](https://ourense.avanzagrupo.com/gt/gtfs-urbano-ourense.zip).
+- Alternativa no NAP estatal: [dataset 1387](https://nap.transportes.gob.es/Files/Detail/1387).
+- **Non importar directamente como fonte de horarios:** a documentación técnica consultada cualifica os GTFS de Ourense como completamente desactualizados, con liñas antigas e horarios incorrectos para determinados servizos (nocturnos e especiais). O feed só se poderá usar como material auxiliar para comparar identificadores, xeometrías e estrutura, tras validar cada rexistro fronte ás fichas oficiais actuais.
+
+### Estimacións individualizadas por parada
+
+Non se localizou un feed público GTFS-Realtime nin SIRI de Ourense. A documentación técnica describe, en cambio, unha consulta web por identificador de parada:
+
+- Endpoint documentado na versión máis recente da guía: `GET https://consultasqrou.avanzagrupo.com/default.aspx/?parada={ID}`.
+- Resposta HTML; as filas de tres celas da táboa `#GridView1` conteñen liña, ruta e minutos restantes.
+- Unha guía anterior documenta tamén `https://estimaciones.avanzagrupo.com/qr.aspx/?stop={ID}`; non se asume que ambos endpoints sigan activos ou sexan equivalentes.
+- Os identificadores deben obterse dos QR físicos das paradas ou dunha fonte municipal verificable. O exemplo `45` da documentación é ilustrativo, non unha identificación confirmada para unha parada da L3.
+
+Isto podería permitir mostrar minutos estimados para unha parada concreta, pero non proporciona por si só horarios teóricos completos por parada ni posiciones GPS de autobuses. Antes de integrar cómpre comprobar a resposta real, a estabilidade do endpoint, o mapeo de IDs a paradas da L3, as políticas de acceso/reutilización e o comportamento cando non hai servizo ou falla a consulta. Non se gardarán estimacións en caché como se fosen horarios oficiais.
+
+Tamén se documenta a consulta de avisos en `https://ourense.avanzagrupo.com/avisos`; a guía describe extracción do HTML das seccións de aviso. Debe validarse antes de automatizar a súa importación.
+
+### Decisión para Bule
+
+- Manter os horarios oficiais de cabeceira xa transcritos como fonte separada e etiquetada.
+- Non utilizar o GTFS antigo para sobrescribir percorridos nin horarios actuais.
+- Investigar os QR da L3 para obter os IDs reais e probar a consulta individualizada.
+- Só mostrar minutos restantes como estimación de chegada, con hora de consulta e estado de dispoñibilidade; nunca como paso horario programado.
+- Non implementar un falso servizo en tempo real se a consulta non se pode verificar.
+
 ## Fonte secundaria: mOUbil / Concello de Ourense
 
 A análise previa da aplicación identificou estes recursos:
