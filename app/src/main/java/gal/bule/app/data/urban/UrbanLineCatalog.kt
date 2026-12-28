@@ -5,7 +5,8 @@ import org.json.JSONObject
 data class OfficialUrbanLine(
     val id: String,
     val code: String,
-    val name: String
+    val name: String,
+    val sourceUrl: String
 )
 
 data class UrbanLineCatalog(
@@ -28,7 +29,8 @@ data class UrbanLineCatalog(
                         OfficialUrbanLine(
                             id = item.getString("id"),
                             code = item.getString("code"),
-                            name = item.getString("name")
+                            name = item.getString("name"),
+                            sourceUrl = item.getString("source_url")
                         )
                     )
                 }
