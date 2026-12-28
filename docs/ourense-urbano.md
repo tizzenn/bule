@@ -68,7 +68,7 @@ Non se localizou un feed público GTFS-Realtime nin SIRI de Ourense. A documenta
 - Unha guía anterior documenta tamén `https://estimaciones.avanzagrupo.com/qr.aspx/?stop={ID}`; non se asume que ambos endpoints sigan activos ou sexan equivalentes.
 - Os identificadores deben obterse dos QR físicos das paradas ou dunha fonte municipal verificable. O exemplo `45` da documentación é ilustrativo, non unha identificación confirmada para unha parada da L3.
 
-Isto podería permitir mostrar minutos estimados para unha parada concreta, pero non proporciona por si só horarios teóricos completos por parada ni posiciones GPS de autobuses. Antes de integrar cómpre comprobar a resposta real, a estabilidade do endpoint, o mapeo de IDs a paradas da L3, as políticas de acceso/reutilización e o comportamento cando non hai servizo ou falla a consulta. Non se gardarán estimacións en caché como se fosen horarios oficiais.
+Isto podería permitir mostrar minutos estimados para unha parada concreta, pero non proporciona por si só horarios teóricos completos por parada nin posicións GPS dos autobuses. Antes de integrar cómpre comprobar a resposta real, a estabilidade do endpoint, o mapeo de IDs a paradas da L3, as políticas de acceso/reutilización e o comportamento cando non hai servizo ou falla a consulta. Non se gardarán estimacións en caché como se fosen horarios oficiais.
 
 Tamén se documenta a consulta de avisos en `https://ourense.avanzagrupo.com/avisos`; a guía describe extracción do HTML das seccións de aviso. Debe validarse antes de automatizar a súa importación.
 
