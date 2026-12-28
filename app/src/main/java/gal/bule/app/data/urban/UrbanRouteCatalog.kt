@@ -15,7 +15,15 @@ data class UrbanLineRoute(
     val sourceUrl: String,
     val directions: List<UrbanRouteDirection>,
     val serviceType: String? = null,
-    val temporaryNotice: String? = null
+    val temporaryNotice: String? = null,
+    val serviceTrips: List<UrbanServiceTrip> = emptyList()
+)
+
+data class UrbanServiceTrip(
+    val id: String,
+    val dayType: String,
+    val departureTime: String,
+    val pattern: String
 )
 
 data class UrbanRouteCatalog(
@@ -58,7 +66,31 @@ data class UrbanRouteCatalog(
                             )
                         }
                     }
-                    require(directions.isNotEmpty()) { "A line route must contain directions" }
+                    val tripArray = line.optJSONArray("service_trips")
+                    val serviceTrips = buildList {
+                        if (tripArray != null) {
+                            for (tripIndex in 0 until tripArray.length()) {
+                                val trip = tripArray.getJSONObject(tripIndex)
+                                val departureTime = trip.getString("departure_time")
+                                val pattern = trip.getString("pattern").trim()
+                                require(departureTime.matches(Regex("\\\\d{2}:\\\\d{2}")) && pattern.isNotBlank()) {
+                                    "A service trip must have a valid departure time and pattern"
+                                }
+                                add(UrbanServiceTrip(
+                                    id = trip.getString("id"),
+                                    dayType = trip.getString("day_type"),
+                                    departureTime = departureTime,
+                                    pattern = pattern
+                                ))
+                            }
+                        }
+                    }
+                    require(directions.isNotEmpty() || serviceTrips.isNotEmpty()) {
+                        "A line entry must contain route directions or service trips"
+                    }
+                    require(serviceTrips.map { it.id }.distinct().size == serviceTrips.size) {
+                        "A line entry contains duplicate service trip IDs"
+                    }
                     require(directions.map { it.id }.distinct().size == directions.size) {
                         "A line route contains duplicate direction IDs"
                     }
@@ -68,7 +100,8 @@ data class UrbanRouteCatalog(
                             sourceUrl = line.getString("source_url"),
                             directions = directions,
                             serviceType = line.optString("service_type").takeIf { it.isNotBlank() && it != "null" },
-                            temporaryNotice = line.optString("temporary_notice").takeIf { it.isNotBlank() && it != "null" }
+                            temporaryNotice = line.optString("temporary_notice").takeIf { it.isNotBlank() && it != "null" },
+                            serviceTrips = serviceTrips
                         )
                     )
                 }

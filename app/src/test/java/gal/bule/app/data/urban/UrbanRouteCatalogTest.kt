@@ -49,6 +49,31 @@ class UrbanRouteCatalogTest {
     }
 
     @Test
+    fun parsesServiceTripsWithoutInventingLinearRoute() {
+        val serviceOnly = """
+            {
+              "dataset_id": "ourense-urban-routes",
+              "dataset_status": "partial_routes_and_weekday_services",
+              "source": {"name": "Avanza Ourense", "retrieved_at": "2026-12-28"},
+              "lines": [{
+                "line_id": "L12",
+                "source_url": "https://example.org/l12",
+                "directions": [],
+                "service_trips": [
+                  {"id": "weekday-01", "day_type": "weekdays", "departure_time": "07:45", "pattern": "Fechos · Fonsillón"}
+                ]
+              }]
+            }
+        """.trimIndent()
+        val route = UrbanRouteCatalog.parse(serviceOnly).routeFor("L12")!!
+
+        assertEquals(0, route.directions.size)
+        assertEquals(1, route.serviceTrips.size)
+        assertEquals("07:45", route.serviceTrips.single().departureTime)
+        assertEquals("Fechos · Fonsillón", route.serviceTrips.single().pattern)
+    }
+
+    @Test
     fun rejectsDuplicateDirectionIds() {
         val duplicate = fixture.replace("\"id\": \"inbound\"", "\"id\": \"outbound\"")
         assertThrows(IllegalArgumentException::class.java) {

@@ -91,7 +91,7 @@ private fun BuleHome(lines: List<OfficialUrbanLine>, routes: List<UrbanLineRoute
                 Spacer(Modifier.height(22.dp))
                 Text("Ourense urbano", color = BuleInk, fontSize = 22.sp, fontWeight = FontWeight.Bold)
                 Text(
-                    "${lines.size} fichas visibles na web de Avanza · ${routes.size} percorridos importados",
+                    "${lines.size} fichas visibles na web de Avanza · ${routes.count { it.directions.isNotEmpty() }} percorridos · ${routes.sumOf { it.serviceTrips.size }} saídas con horario",
                     color = Color.DarkGray,
                     fontSize = 14.sp
                 )
@@ -145,7 +145,7 @@ private fun LineCard(line: OfficialUrbanLine, hasRoute: Boolean, onClick: () -> 
             Column {
                 Text(line.name, color = BuleInk, fontWeight = FontWeight.SemiBold, fontSize = 15.sp)
                 Text(
-                    if (hasRoute) "Ver paradas e percorrido" else "Abrir ficha oficial · percorrido e horarios",
+                    if (hasRoute) "Consultar paradas ou expedicións" else "Abrir ficha oficial · percorrido e horarios",
                     color = Color.Gray,
                     fontSize = 12.sp
                 )
@@ -191,7 +191,39 @@ private fun UrbanLineDetail(
                 modifier = Modifier.weight(1f),
                 verticalArrangement = Arrangement.spacedBy(12.dp)
             ) {
-                route.directions.forEach { direction ->
+                if (route.serviceTrips.isNotEmpty()) {
+                item {
+                    Text(
+                        "Saídas publicadas · laborables",
+                        color = BuleRed,
+                        fontWeight = FontWeight.Bold,
+                        fontSize = 18.sp,
+                        modifier = Modifier.padding(top = 12.dp)
+                    )
+                    Text(
+                        "A hora corresponde á expedición indicada, non ao paso por cada parada. Non hai aquí horarios de fin de semana ou festivos.",
+                        color = Color.Gray,
+                        fontSize = 12.sp,
+                        modifier = Modifier.padding(vertical = 6.dp)
+                    )
+                }
+                items(route.serviceTrips, key = { it.id }) { trip ->
+                    Row(
+                        modifier = Modifier.fillMaxWidth().padding(vertical = 7.dp),
+                        verticalAlignment = Alignment.Top,
+                        horizontalArrangement = Arrangement.spacedBy(14.dp)
+                    ) {
+                        Text(
+                            trip.departureTime,
+                            color = BuleRed,
+                            fontWeight = FontWeight.Bold,
+                            fontSize = 17.sp
+                        )
+                        Text(trip.pattern, color = BuleInk, fontSize = 14.sp)
+                    }
+                }
+            }
+            route.directions.forEach { direction ->
                     item(key = "${route.lineId}-${direction.id}-header") {
                         Column(modifier = Modifier.fillMaxWidth().padding(top = 12.dp)) {
                             Text(

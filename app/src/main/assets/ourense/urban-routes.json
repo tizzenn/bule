@@ -7,14 +7,15 @@
     "retrieved_at": "2026-12-28",
     "policy": "Transcription of published stop sequences; reuse terms pending review"
   },
-  "dataset_status": "partial_routes_no_timetables",
+  "dataset_status": "partial_routes_and_weekday_services",
   "limitations": [
     "Están importados os percorridos das liñas 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14A, 14B e 16.",
     "As liñas 14A e 14B son servizos nocturnos Moucho Bus; non deben confundirse coas liñas diúrnas.",
     "As secuencias indican a orde das paradas publicada pola fonte; non inclúen coordenadas nin tempos de paso.",
     "Non se importan horarios nesta versión: os extractos dispoñibles non permiten confirmar un calendario completo e vixente.",
     "A liña 5 inclúe a secuencia publicada cun aviso de desvío por obras; comprobar a súa vixencia antes de presentar o percorrido como normal.",
-    "A liña 3 incorpora o percorrido publicado actualmente en ida e volta; revisar os avisos temporais da ficha antes de cada versión."
+    "A liña 3 incorpora o percorrido publicado actualmente en ida e volta; revisar os avisos temporais da ficha antes de cada versión.",
+    "A liña 12 incorpora 32 expedicións laborables publicadas; non hai aínda calendario de sábados, domingos ou festivos nin tempos de paso por paradas."
   ],
   "lines": [
     {
@@ -1308,6 +1309,205 @@
             "Estrada Vigo nº 30",
             "Santa Cruz"
           ]
+        }
+      ]
+    },
+    {
+      "line_id": "L12",
+      "source_url": "https://servicios-especiales.avanzagrupo.com/ourense/linea-12",
+      "directions": [],
+      "service_trips": [
+        {
+          "id": "weekday-01",
+          "day_type": "weekdays",
+          "departure_time": "07:45",
+          "pattern": "Fechos · Seoane · Intermodal · Xoan XXIII (Abanca) · X. Posío · Fonsillón"
+        },
+        {
+          "id": "weekday-02",
+          "day_type": "weekdays",
+          "departure_time": "09:00",
+          "pattern": "Fonsillón · Finca Fierro · X. Posío · P. San Lázaro"
+        },
+        {
+          "id": "weekday-03",
+          "day_type": "weekdays",
+          "departure_time": "09:25",
+          "pattern": "P. San Lázaro · Xoan XXIII (Abanca) · X. Posío · Carballeira · Rabo de Galo"
+        },
+        {
+          "id": "weekday-04",
+          "day_type": "weekdays",
+          "departure_time": "09:50",
+          "pattern": "Rabo de Galo · Carballeira · X. Posío · P. San Lázaro · Mende"
+        },
+        {
+          "id": "weekday-05",
+          "day_type": "weekdays",
+          "departure_time": "10:15",
+          "pattern": "Mende · Xoán XXIII (Abanca) · X. Posío · Carballeira · Rabo de Galo"
+        },
+        {
+          "id": "weekday-06",
+          "day_type": "weekdays",
+          "departure_time": "10:40",
+          "pattern": "Rabo de Galo · Carballeira · X. Posío · P. San Lázaro"
+        },
+        {
+          "id": "weekday-07",
+          "day_type": "weekdays",
+          "departure_time": "11:00",
+          "pattern": "P. San Lázaro · Xoán XXIII (Abanca) · X. Posío · M. Macías · Fonsillón"
+        },
+        {
+          "id": "weekday-08",
+          "day_type": "weekdays",
+          "departure_time": "11:15",
+          "pattern": "Fonsillón · Finca Fierro · X. Posío · P. San Lázaro · Mende"
+        },
+        {
+          "id": "weekday-09",
+          "day_type": "weekdays",
+          "departure_time": "11:50",
+          "pattern": "Mende · Xoán XXIII (Abanca) · X. Posío · Carballeira · Rabo de Galo"
+        },
+        {
+          "id": "weekday-10",
+          "day_type": "weekdays",
+          "departure_time": "12:20",
+          "pattern": "Rabo de Galo · Carballeira · X. Posío · P. San Lázaro · Mende"
+        },
+        {
+          "id": "weekday-11",
+          "day_type": "weekdays",
+          "departure_time": "12:45",
+          "pattern": "Mende · Xoan XXIII (Abanca)"
+        },
+        {
+          "id": "weekday-12",
+          "day_type": "weekdays",
+          "departure_time": "13:20",
+          "pattern": "Xoan XXIII (Abanca) · X. Posío · Fonsillón"
+        },
+        {
+          "id": "weekday-13",
+          "day_type": "weekdays",
+          "departure_time": "13:45",
+          "pattern": "Fonsillón · Finca Fierro · X. Posío"
+        },
+        {
+          "id": "weekday-14",
+          "day_type": "weekdays",
+          "departure_time": "14:00",
+          "pattern": "X. Posío · P. San Lázaro · Intermodal · Seoane · Fechos"
+        },
+        {
+          "id": "weekday-15",
+          "day_type": "weekdays",
+          "departure_time": "14:40",
+          "pattern": "Fechos · Intermodal · P. San Lázaro · X. Posío · Fonsillón"
+        },
+        {
+          "id": "weekday-16",
+          "day_type": "weekdays",
+          "departure_time": "15:20",
+          "pattern": "Fonsillón · Finca Fierro · X. Posío · P. San Lázaro · Mende"
+        },
+        {
+          "id": "weekday-17",
+          "day_type": "weekdays",
+          "departure_time": "15:45",
+          "pattern": "Mende · Xoan XXIII (Abanca)"
+        },
+        {
+          "id": "weekday-18",
+          "day_type": "weekdays",
+          "departure_time": "15:50",
+          "pattern": "Xoan XXIII (Abanca) · X. Posío · Carballeira · Rabo de Galo"
+        },
+        {
+          "id": "weekday-19",
+          "day_type": "weekdays",
+          "departure_time": "16:20",
+          "pattern": "Rabo de Galo · Carballeira · X. Posío · P. San Lázaro · Mende"
+        },
+        {
+          "id": "weekday-20",
+          "day_type": "weekdays",
+          "departure_time": "16:45",
+          "pattern": "Mende · Xoan XXIII (Abanca) · X. Posío · Carballeira · Rabo de Galo"
+        },
+        {
+          "id": "weekday-21",
+          "day_type": "weekdays",
+          "departure_time": "17:15",
+          "pattern": "Rabo de Galo · Carballeira · X. Posío · P. San Lázaro"
+        },
+        {
+          "id": "weekday-22",
+          "day_type": "weekdays",
+          "departure_time": "17:30",
+          "pattern": "P. San Lázaro · Xoan XXIII (Abanca) · X. Posío · Carballeira · Rabo de Galo"
+        },
+        {
+          "id": "weekday-23",
+          "day_type": "weekdays",
+          "departure_time": "17:50",
+          "pattern": "Rabo de Galo · Carballeira · X. Posío · P. San Lázaro · Mende"
+        },
+        {
+          "id": "weekday-24",
+          "day_type": "weekdays",
+          "departure_time": "18:20",
+          "pattern": "Mende · Xoan XXIII (Abanca)"
+        },
+        {
+          "id": "weekday-25",
+          "day_type": "weekdays",
+          "departure_time": "18:30",
+          "pattern": "Xoan XXIII (Abanca) · X. Posío · Fonsillón"
+        },
+        {
+          "id": "weekday-26",
+          "day_type": "weekdays",
+          "departure_time": "18:45",
+          "pattern": "Fonsillón · Finca Fierro · X. Posío"
+        },
+        {
+          "id": "weekday-27",
+          "day_type": "weekdays",
+          "departure_time": "19:00",
+          "pattern": "X. Posío · P. San Lázaro · Intermodal · Seoane · Fechos"
+        },
+        {
+          "id": "weekday-28",
+          "day_type": "weekdays",
+          "departure_time": "19:45",
+          "pattern": "Fechos · Intermodal · Xoan XXIII (Abanca) · X. Posío · Fonsillón"
+        },
+        {
+          "id": "weekday-29",
+          "day_type": "weekdays",
+          "departure_time": "20:25",
+          "pattern": "Fonsillón · Finca Fierro · P. San Lázaro · Mende"
+        },
+        {
+          "id": "weekday-30",
+          "day_type": "weekdays",
+          "departure_time": "21:00",
+          "pattern": "Mende · Xoán XXIII (Abanca) · X. Posío · Carballeira · Rabo de Galo"
+        },
+        {
+          "id": "weekday-31",
+          "day_type": "weekdays",
+          "departure_time": "21:30",
+          "pattern": "Rabo de Galo · Carballeira · M. Macías · X. Posío · P. San Lázaro · Mende"
+        },
+        {
+          "id": "weekday-32",
+          "day_type": "weekdays",
+          "departure_time": "22:00",
+          "pattern": "Mende · Xoan XXIII (Abanca)"
         }
       ]
     }
