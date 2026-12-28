@@ -11,12 +11,11 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
-import androidx.compose.material3.Card
-import androidx.compose.material3.CardDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -55,31 +54,33 @@ private fun BuleHome() {
                     Text("Bule", color = BuleInk, fontSize = 32.sp, fontWeight = FontWeight.Black)
                     Text("O transporte público, máis preto.", color = Color.DarkGray, fontSize = 14.sp)
                 }
-                Text("GAL", color = BuleRed, fontWeight = FontWeight.Bold)
+                Text("OURENSE", color = BuleRed, fontWeight = FontWeight.Bold)
             }
             Spacer(Modifier.height(28.dp))
-            Text("Ourense urbano", color = BuleInk, fontSize = 22.sp, fontWeight = FontWeight.Bold)\n            Spacer(Modifier.height(4.dp))\n            Text("Comezamos polo servizo urbano da cidade.", color = Color.DarkGray, fontSize = 14.sp)
-            Spacer(Modifier.height(12.dp))
+            Text("Ourense urbano", color = BuleInk, fontSize = 22.sp, fontWeight = FontWeight.Bold)
+            Spacer(Modifier.height(4.dp))
+            Text("Comezamos polo servizo urbano da cidade.", color = Color.DarkGray, fontSize = 14.sp)
+            Spacer(Modifier.height(16.dp))
             Card(
                 modifier = Modifier.fillMaxWidth(),
                 colors = CardDefaults.cardColors(containerColor = Color.White)
             ) {
                 Column(Modifier.padding(18.dp)) {
-                    Text("Liñas e paradas de Ourense", fontWeight = FontWeight.SemiBold, fontSize = 17.sp)
+                    Text("Liñas e paradas", fontWeight = FontWeight.SemiBold, fontSize = 17.sp)
                     Spacer(Modifier.height(6.dp))
-                    Text("Estamos a preparar a importación dos datos oficiais de mOUbil e o contraste cos horarios públicos de Avanza.", color = Color.Gray)
+                    Text(
+                        "Estamos a preparar a importación dos datos oficiais de mOUbil e o contraste cos horarios públicos de Avanza.",
+                        color = Color.Gray
+                    )
                 }
             }
             Spacer(Modifier.height(24.dp))
-            Text("Primeira cobertura", color = BuleInk, fontSize = 19.sp, fontWeight = FontWeight.Bold)
+            Text("Estado dos datos", color = BuleInk, fontSize = 19.sp, fontWeight = FontWeight.Bold)
             Spacer(Modifier.height(10.dp))
-            LazyColumn(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                item { CoverageCard("Ourense", "Transporte urbano", "En preparación") }
-                item { CoverageCard("Galicia", "Autobús metropolitano e interurbano", "En preparación") }
-            }
+            CoverageCard("Autobús urbano de Ourense", "Prioridade de desenvolvemento", "En preparación")
             Spacer(Modifier.weight(1f))
             Text(
-                "Os horarios e servizos aparecerán só cando estean contrastados coa súa fonte.",
+                "Os horarios só se publicarán cando estean contrastados coa súa fonte.",
                 color = Color.Gray,
                 fontSize = 12.sp
             )
