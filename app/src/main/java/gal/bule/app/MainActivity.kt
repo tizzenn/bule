@@ -211,6 +211,9 @@ private fun UrbanLineDetail(
                         route.serviceScheduleRetrievedAt?.let { date ->
                             Text("Fonte horaria consultada: $date", color = Color.Gray, fontSize = 11.sp, modifier = Modifier.padding(bottom = 4.dp))
                         }
+                        route.serviceScheduleNote?.let { note ->
+                            Text(note, color = Color(0xFF8A4B08), fontSize = 12.sp, modifier = Modifier.padding(bottom = 6.dp))
+                        }
                     }
                     route.serviceTrips.groupBy { it.dayType }.forEach { (dayType, trips) ->
                         item(key = "${route.lineId}-$dayType-header") {

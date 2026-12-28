@@ -40,6 +40,18 @@ class UrbanRouteCatalogTest {
         assertEquals(46, line2.serviceTrips.count { it.dayType == "saturdays" })
         assertEquals(44, line2.serviceTrips.count { it.dayType == "sundays_holidays" })
         assertEquals("2026-12-28", line2.serviceScheduleRetrievedAt)
+        val line3 = catalog.routeFor("L3")!!
+        assertEquals(32, line3.serviceTrips.count { it.dayType == "weekdays" && it.pattern.startsWith("Ida") })
+        assertEquals(32, line3.serviceTrips.count { it.dayType == "weekdays" && it.pattern.startsWith("Volta") })
+        assertEquals(19, line3.serviceTrips.count { it.dayType == "saturdays" && it.pattern.startsWith("Ida") })
+        assertEquals(19, line3.serviceTrips.count { it.dayType == "saturdays" && it.pattern.startsWith("Volta") })
+        assertEquals(12, line3.serviceTrips.count { it.dayType == "sundays_holidays" && it.pattern.startsWith("Ida") })
+        assertEquals(12, line3.serviceTrips.count { it.dayType == "sundays_holidays" && it.pattern.startsWith("Volta") })
+        assertEquals("22:10", line3.serviceTrips.first { it.id == "weekday-out-32" }.departureTime)
+        assertEquals("Rúa da Rábeda s/n", line3.directions.first { it.id == "outbound" }.stops[49])
+        assertEquals("Rúa da Rábeda s/n", line3.directions.first { it.id == "inbound" }.stops[1])
+        assertEquals("2026-12-28", line3.serviceScheduleRetrievedAt)
+        assertNotNull(line3.serviceScheduleNote)
     }
 
     @Test

@@ -2177,6 +2177,7 @@
             "Rua Cumial nº 2",
             "Bemposta",
             "Rua Cumial nº 20",
+            "Rúa da Rábeda s/n",
             "Aparcamiento Hotel Auriense"
           ]
         },
@@ -2187,6 +2188,7 @@
           "destination": "Santa Cruz",
           "stops": [
             "Aparcamiento Hotel Auriense",
+            "Rúa da Rábeda s/n",
             "Rua do Cumial",
             "Rua Cumial nº 20",
             "Bemposta",
@@ -2238,7 +2240,768 @@
             "Santa Cruz"
           ]
         }
-      ]
+      ],
+      "service_trips": [
+        {
+          "id": "weekday-out-01",
+          "day_type": "weekdays",
+          "departure_time": "06:40",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "weekday-out-02",
+          "day_type": "weekdays",
+          "departure_time": "07:10",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "weekday-out-03",
+          "day_type": "weekdays",
+          "departure_time": "07:40",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "weekday-out-04",
+          "day_type": "weekdays",
+          "departure_time": "08:10",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "weekday-out-05",
+          "day_type": "weekdays",
+          "departure_time": "08:40",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "weekday-out-06",
+          "day_type": "weekdays",
+          "departure_time": "09:10",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "weekday-out-07",
+          "day_type": "weekdays",
+          "departure_time": "09:40",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "weekday-out-08",
+          "day_type": "weekdays",
+          "departure_time": "10:10",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "weekday-out-09",
+          "day_type": "weekdays",
+          "departure_time": "10:40",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "weekday-out-10",
+          "day_type": "weekdays",
+          "departure_time": "11:10",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "weekday-out-11",
+          "day_type": "weekdays",
+          "departure_time": "11:40",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "weekday-out-12",
+          "day_type": "weekdays",
+          "departure_time": "12:10",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "weekday-out-13",
+          "day_type": "weekdays",
+          "departure_time": "12:40",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "weekday-out-14",
+          "day_type": "weekdays",
+          "departure_time": "13:10",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "weekday-out-15",
+          "day_type": "weekdays",
+          "departure_time": "13:40",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "weekday-out-16",
+          "day_type": "weekdays",
+          "departure_time": "14:10",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "weekday-out-17",
+          "day_type": "weekdays",
+          "departure_time": "14:40",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "weekday-out-18",
+          "day_type": "weekdays",
+          "departure_time": "15:10",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "weekday-out-19",
+          "day_type": "weekdays",
+          "departure_time": "15:40",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "weekday-out-20",
+          "day_type": "weekdays",
+          "departure_time": "16:10",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "weekday-out-21",
+          "day_type": "weekdays",
+          "departure_time": "16:40",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "weekday-out-22",
+          "day_type": "weekdays",
+          "departure_time": "17:10",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "weekday-out-23",
+          "day_type": "weekdays",
+          "departure_time": "17:40",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "weekday-out-24",
+          "day_type": "weekdays",
+          "departure_time": "18:10",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "weekday-out-25",
+          "day_type": "weekdays",
+          "departure_time": "18:40",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "weekday-out-26",
+          "day_type": "weekdays",
+          "departure_time": "19:10",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "weekday-out-27",
+          "day_type": "weekdays",
+          "departure_time": "19:40",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "weekday-out-28",
+          "day_type": "weekdays",
+          "departure_time": "20:10",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "weekday-out-29",
+          "day_type": "weekdays",
+          "departure_time": "20:40",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "weekday-out-30",
+          "day_type": "weekdays",
+          "departure_time": "21:10",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "weekday-out-31",
+          "day_type": "weekdays",
+          "departure_time": "21:40",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "weekday-out-32",
+          "day_type": "weekdays",
+          "departure_time": "22:10",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "weekday-in-01",
+          "day_type": "weekdays",
+          "departure_time": "06:25",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "weekday-in-02",
+          "day_type": "weekdays",
+          "departure_time": "06:55",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "weekday-in-03",
+          "day_type": "weekdays",
+          "departure_time": "07:25",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "weekday-in-04",
+          "day_type": "weekdays",
+          "departure_time": "07:55",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "weekday-in-05",
+          "day_type": "weekdays",
+          "departure_time": "08:25",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "weekday-in-06",
+          "day_type": "weekdays",
+          "departure_time": "08:55",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "weekday-in-07",
+          "day_type": "weekdays",
+          "departure_time": "09:25",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "weekday-in-08",
+          "day_type": "weekdays",
+          "departure_time": "09:55",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "weekday-in-09",
+          "day_type": "weekdays",
+          "departure_time": "10:25",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "weekday-in-10",
+          "day_type": "weekdays",
+          "departure_time": "10:55",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "weekday-in-11",
+          "day_type": "weekdays",
+          "departure_time": "11:25",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "weekday-in-12",
+          "day_type": "weekdays",
+          "departure_time": "11:55",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "weekday-in-13",
+          "day_type": "weekdays",
+          "departure_time": "12:25",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "weekday-in-14",
+          "day_type": "weekdays",
+          "departure_time": "12:55",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "weekday-in-15",
+          "day_type": "weekdays",
+          "departure_time": "13:25",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "weekday-in-16",
+          "day_type": "weekdays",
+          "departure_time": "13:55",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "weekday-in-17",
+          "day_type": "weekdays",
+          "departure_time": "14:25",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "weekday-in-18",
+          "day_type": "weekdays",
+          "departure_time": "14:55",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "weekday-in-19",
+          "day_type": "weekdays",
+          "departure_time": "15:25",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "weekday-in-20",
+          "day_type": "weekdays",
+          "departure_time": "15:55",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "weekday-in-21",
+          "day_type": "weekdays",
+          "departure_time": "16:25",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "weekday-in-22",
+          "day_type": "weekdays",
+          "departure_time": "16:55",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "weekday-in-23",
+          "day_type": "weekdays",
+          "departure_time": "17:25",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "weekday-in-24",
+          "day_type": "weekdays",
+          "departure_time": "17:55",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "weekday-in-25",
+          "day_type": "weekdays",
+          "departure_time": "18:25",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "weekday-in-26",
+          "day_type": "weekdays",
+          "departure_time": "18:55",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "weekday-in-27",
+          "day_type": "weekdays",
+          "departure_time": "19:25",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "weekday-in-28",
+          "day_type": "weekdays",
+          "departure_time": "19:55",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "weekday-in-29",
+          "day_type": "weekdays",
+          "departure_time": "20:25",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "weekday-in-30",
+          "day_type": "weekdays",
+          "departure_time": "20:55",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "weekday-in-31",
+          "day_type": "weekdays",
+          "departure_time": "21:25",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "weekday-in-32",
+          "day_type": "weekdays",
+          "departure_time": "21:55",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "saturday-out-01",
+          "day_type": "saturdays",
+          "departure_time": "06:50",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "saturday-out-02",
+          "day_type": "saturdays",
+          "departure_time": "07:40",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "saturday-out-03",
+          "day_type": "saturdays",
+          "departure_time": "08:30",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "saturday-out-04",
+          "day_type": "saturdays",
+          "departure_time": "09:20",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "saturday-out-05",
+          "day_type": "saturdays",
+          "departure_time": "10:10",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "saturday-out-06",
+          "day_type": "saturdays",
+          "departure_time": "11:00",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "saturday-out-07",
+          "day_type": "saturdays",
+          "departure_time": "11:50",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "saturday-out-08",
+          "day_type": "saturdays",
+          "departure_time": "12:40",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "saturday-out-09",
+          "day_type": "saturdays",
+          "departure_time": "13:30",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "saturday-out-10",
+          "day_type": "saturdays",
+          "departure_time": "14:20",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "saturday-out-11",
+          "day_type": "saturdays",
+          "departure_time": "15:10",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "saturday-out-12",
+          "day_type": "saturdays",
+          "departure_time": "16:00",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "saturday-out-13",
+          "day_type": "saturdays",
+          "departure_time": "16:50",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "saturday-out-14",
+          "day_type": "saturdays",
+          "departure_time": "17:40",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "saturday-out-15",
+          "day_type": "saturdays",
+          "departure_time": "18:30",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "saturday-out-16",
+          "day_type": "saturdays",
+          "departure_time": "19:20",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "saturday-out-17",
+          "day_type": "saturdays",
+          "departure_time": "20:10",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "saturday-out-18",
+          "day_type": "saturdays",
+          "departure_time": "21:00",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "saturday-out-19",
+          "day_type": "saturdays",
+          "departure_time": "21:50",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "saturday-in-01",
+          "day_type": "saturdays",
+          "departure_time": "06:25",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "saturday-in-02",
+          "day_type": "saturdays",
+          "departure_time": "07:15",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "saturday-in-03",
+          "day_type": "saturdays",
+          "departure_time": "08:05",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "saturday-in-04",
+          "day_type": "saturdays",
+          "departure_time": "08:55",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "saturday-in-05",
+          "day_type": "saturdays",
+          "departure_time": "09:45",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "saturday-in-06",
+          "day_type": "saturdays",
+          "departure_time": "10:35",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "saturday-in-07",
+          "day_type": "saturdays",
+          "departure_time": "11:25",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "saturday-in-08",
+          "day_type": "saturdays",
+          "departure_time": "12:15",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "saturday-in-09",
+          "day_type": "saturdays",
+          "departure_time": "13:05",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "saturday-in-10",
+          "day_type": "saturdays",
+          "departure_time": "13:55",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "saturday-in-11",
+          "day_type": "saturdays",
+          "departure_time": "14:45",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "saturday-in-12",
+          "day_type": "saturdays",
+          "departure_time": "15:35",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "saturday-in-13",
+          "day_type": "saturdays",
+          "departure_time": "16:25",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "saturday-in-14",
+          "day_type": "saturdays",
+          "departure_time": "17:15",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "saturday-in-15",
+          "day_type": "saturdays",
+          "departure_time": "18:05",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "saturday-in-16",
+          "day_type": "saturdays",
+          "departure_time": "18:55",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "saturday-in-17",
+          "day_type": "saturdays",
+          "departure_time": "19:45",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "saturday-in-18",
+          "day_type": "saturdays",
+          "departure_time": "20:35",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "saturday-in-19",
+          "day_type": "saturdays",
+          "departure_time": "21:25",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "sunday-out-01",
+          "day_type": "sundays_holidays",
+          "departure_time": "07:35",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "sunday-out-02",
+          "day_type": "sundays_holidays",
+          "departure_time": "08:50",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "sunday-out-03",
+          "day_type": "sundays_holidays",
+          "departure_time": "10:05",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "sunday-out-04",
+          "day_type": "sundays_holidays",
+          "departure_time": "11:20",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "sunday-out-05",
+          "day_type": "sundays_holidays",
+          "departure_time": "12:35",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "sunday-out-06",
+          "day_type": "sundays_holidays",
+          "departure_time": "13:50",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "sunday-out-07",
+          "day_type": "sundays_holidays",
+          "departure_time": "15:05",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "sunday-out-08",
+          "day_type": "sundays_holidays",
+          "departure_time": "16:20",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "sunday-out-09",
+          "day_type": "sundays_holidays",
+          "departure_time": "17:35",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "sunday-out-10",
+          "day_type": "sundays_holidays",
+          "departure_time": "18:50",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "sunday-out-11",
+          "day_type": "sundays_holidays",
+          "departure_time": "20:05",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "sunday-out-12",
+          "day_type": "sundays_holidays",
+          "departure_time": "21:20",
+          "pattern": "Ida · Santa Cruz → Hotel Auriense"
+        },
+        {
+          "id": "sunday-in-01",
+          "day_type": "sundays_holidays",
+          "departure_time": "07:35",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "sunday-in-02",
+          "day_type": "sundays_holidays",
+          "departure_time": "08:50",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "sunday-in-03",
+          "day_type": "sundays_holidays",
+          "departure_time": "10:05",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "sunday-in-04",
+          "day_type": "sundays_holidays",
+          "departure_time": "11:20",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "sunday-in-05",
+          "day_type": "sundays_holidays",
+          "departure_time": "12:35",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "sunday-in-06",
+          "day_type": "sundays_holidays",
+          "departure_time": "13:50",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "sunday-in-07",
+          "day_type": "sundays_holidays",
+          "departure_time": "15:05",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "sunday-in-08",
+          "day_type": "sundays_holidays",
+          "departure_time": "16:20",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "sunday-in-09",
+          "day_type": "sundays_holidays",
+          "departure_time": "17:35",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "sunday-in-10",
+          "day_type": "sundays_holidays",
+          "departure_time": "18:50",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "sunday-in-11",
+          "day_type": "sundays_holidays",
+          "departure_time": "20:05",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        },
+        {
+          "id": "sunday-in-12",
+          "day_type": "sundays_holidays",
+          "departure_time": "21:20",
+          "pattern": "Volta · Hotel Auriense → Santa Cruz"
+        }
+      ],
+      "service_schedule_source_url": "https://ourense.avanzagrupo.com/documents/d/ourense/l3#page=2",
+      "service_schedule_retrieved_at": "2026-12-28",
+      "service_schedule_note": "A saída das 22:10 en laborables só chega ata Xardín do Posío. Os horarios do folleto deben contrastarse coa ficha dinámica antes dunha publicación estable."
     },
     {
       "line_id": "L12",
