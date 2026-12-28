@@ -16,7 +16,7 @@ Non se engade unha liña 15 nin se elimina ningunha entrada ata aclarar a discre
 
 ## Percorridos importados
 
-O ficheiro `app/src/main/assets/ourense/urban-routes.json` contén secuencias oficiais transcritas para 12 entradas, separadas por sentido:
+O ficheiro `app/src/main/assets/ourense/urban-routes.json` contén secuencias oficiais transcritas para 14 entradas (12 diúrnas e 2 nocturnas), separadas por sentido:
 
 | Liña | Ida | Volta | Tipo |
 |---|---:|---:|---|
@@ -66,7 +66,6 @@ mOUbil empregarase como contraste e posible fonte complementaria cando se confir
 - [x] Discrepancia entre o catálogo web e o centro de axuda documentada.
 - [x] Percorridos de ida e volta importados para as liñas 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14A, 14B e 16.
 - [x] Pantalla de detalle con orde de paradas para todas as liñas importadas.
-- [ ] Aclarar con Avanza/Concello a situación da liña 15 e a cobertura oficial actual.
 - [ ] Revisar e documentar as condicións de reutilización dos datos de Avanza.
 - [ ] Contrastar os percorridos importados cos avisos e co Concello/mOUbil.
 - [ ] Resolver a estrutura de ramais da liña 3.
