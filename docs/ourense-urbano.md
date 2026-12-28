@@ -23,19 +23,21 @@ O ficheiro `app/src/main/assets/ourense/urban-routes.json` contén secuencias of
 | L1 | 21 | 20 | Diúrna |
 | L2 | 22 | 21 | Diúrna |
 | L4 | 33 | 35 | Diúrna |
+| L5 | 37 | 35 | Diúrna · desvío por obras publicado |
 | L6 | 39 | 33 | Diúrna |
 | L7 | 29 | 29 | Diúrna |
 | L8 | 22 | 19 | Diúrna |
 | L9 | 33 | 31 | Diúrna |
 | L10 | 29 | 26 | Diúrna |
 | L11 | 41 | 39 | Diúrna |
+| L13 | 63 | 64 | Diúrna |
 | L14A | 22 | 20 | Nocturna · Moucho Bus |
 | L14B | 19 | 18 | Nocturna · Moucho Bus |
 | L16 | 30 | 31 | Diúrna |
 
 As secuencias proceden das fichas dinámicas oficiais de Avanza consultadas o 28-12-2026. A aplicación permite abrir o detalle e consultar a orde das paradas. Non hai coordenadas nin tempos de paso por parada neste conxunto de datos.
 
-As liñas 14A e 14B son servizos nocturnos Moucho Bus e non deben tratarse como liñas diúrnas. A extracción da liña 3 presenta unha secuencia complexa con ramais ou variantes; queda fóra ata poder modelala sen simplificación enganosa.
+As liñas 14A e 14B son servizos nocturnos Moucho Bus e non deben tratarse como liñas diúrnas. A ficha da L5 mostraba un aviso de desvío por obras na estrada do Seminario cando se consultou: a secuencia importada reflicte ese itinerario publicado e debe revisarse antes de presentala como percorrido normal. A extracción da liña 3 presenta unha secuencia complexa con ramais ou variantes; queda fóra ata poder modelala sen simplificación enganosa. A L12 tamén require un modelo de expedicións/patrones, non unha única ruta lineal.
 
 As fichas poden cambiar por avisos e desvíos temporais. Antes de publicar unha versión estable hai que volver contrastar cada secuencia e documentar os avisos activos.
 
@@ -62,12 +64,13 @@ mOUbil empregarase como contraste e posible fonte complementaria cando se confir
 - [x] Modelo urbano específico e cliente HTTP configurable para mOUbil.
 - [x] Catálogo das 16 entradas visibles na páxina actual de Avanza.
 - [x] Discrepancia entre o catálogo web e o centro de axuda documentada.
-- [x] Percorridos de ida e volta importados para as liñas 1, 2, 4, 6, 7, 8, 9, 10, 11, 14A, 14B e 16.
+- [x] Percorridos de ida e volta importados para as liñas 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14A, 14B e 16.
 - [x] Pantalla de detalle con orde de paradas para todas as liñas importadas.
 - [ ] Aclarar con Avanza/Concello a situación da liña 15 e a cobertura oficial actual.
 - [ ] Revisar e documentar as condicións de reutilización dos datos de Avanza.
 - [ ] Contrastar os percorridos importados cos avisos e co Concello/mOUbil.
-- [ ] Resolver a estrutura de ramais da liña 3 e importar as liñas 5, 12 e 13.
+- [ ] Resolver a estrutura de ramais da liña 3.
+- [ ] Modelar as expedicións e variantes da liña 12.
 - [ ] Aclarar se existe a liña 15 e obter o seu percorrido se corresponde.
 - [ ] Importar expedicións completas e actuais por tipo de día.
 - [ ] Incorporar avisos e resolver cambios temporais.
