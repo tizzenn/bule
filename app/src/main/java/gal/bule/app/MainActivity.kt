@@ -113,7 +113,7 @@ private fun BuleHome(lines: List<OfficialUrbanLine>, routes: List<UrbanLineRoute
                 }
                 Spacer(Modifier.height(10.dp))
                 Text(
-                    "Percorridos detallados dispoñibles nas liñas 7 e 16. O resto abre a ficha oficial. Horarios completos en proceso de contraste.",
+                    "As liñas con percorrido importado mostran a orde oficial das paradas. O resto abre a ficha de Avanza. Horarios completos en proceso de contraste.",
                     color = Color.Gray,
                     fontSize = 12.sp
                 )
@@ -175,6 +175,12 @@ private fun UrbanLineDetail(
                 fontWeight = FontWeight.Black
             )
             Text(line?.name ?: "Percorrido urbano", color = Color.DarkGray, fontSize = 15.sp)
+            if (route.serviceType == "night_moucho_bus") {
+                Text("Servizo nocturno · Moucho Bus", color = BuleRed, fontWeight = FontWeight.Bold, fontSize = 13.sp)
+            }
+            route.temporaryNotice?.let { notice ->
+                Text(notice, color = Color(0xFF8A4B08), fontSize = 12.sp, modifier = Modifier.padding(vertical = 6.dp))
+            }
             Spacer(Modifier.height(8.dp))
             Text(
                 "Paradas oficiais · sen horarios de paso estimados",
