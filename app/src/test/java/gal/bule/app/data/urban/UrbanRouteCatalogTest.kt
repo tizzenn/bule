@@ -52,6 +52,9 @@ class UrbanRouteCatalogTest {
         assertEquals("Rúa da Rábeda s/n", line3.directions.first { it.id == "inbound" }.stops[1])
         assertEquals("2026-12-28", line3.serviceScheduleRetrievedAt)
         assertNotNull(line3.serviceScheduleNote)
+        assertEquals("2026-05-25", line3.routeNoticeDate)
+        assertNotNull(line3.routeNotice)
+        assertEquals("Ida · Santa Cruz → Xardín do Posío (servizo parcial)", line3.serviceTrips.first { it.id == "weekday-out-32" }.pattern)
     }
 
     @Test

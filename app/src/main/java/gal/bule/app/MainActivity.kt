@@ -186,6 +186,9 @@ private fun UrbanLineDetail(
                     Text(notice, color = Color(0xFF8A4B08), fontSize = 12.sp, modifier = Modifier.padding(vertical = 6.dp))
                 }
             }
+            route.routeNotice?.let { notice ->
+                Text(notice, color = Color(0xFF8A4B08), fontSize = 12.sp, modifier = Modifier.padding(vertical = 6.dp))
+            }
             Spacer(Modifier.height(8.dp))
             if (route.directions.isNotEmpty()) {
                 Text(
