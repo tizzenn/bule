@@ -35,9 +35,15 @@ A integración de cada fonte estará condicionada á súa dispoñibilidade técn
 
 Fase inicial: definición da arquitectura, verificación das fontes de datos e preparación do colector. A aplicación Android e os datos de servizo aínda non se consideran listos para uso público.
 
+## Arquitectura de datos
+
+O núcleo do modelo separa operadores, liñas, paradas, expedicións, horarios por parada, calendarios e fontes. Cada rexistro conserva a referencia á súa fonte. A validación detecta referencias rotas, identificadores duplicados, coordenadas inválidas e secuencias de paradas incorrectas antes de aceptar unha importación.
+
+A interface de acceso aos datos está illada detrás de `TransitRepository`, para poder combinar no futuro datos locais importados e servizos remotos verificados sen acoplar a interface gráfica a un provedor concreto.
+
 ## Desenvolvemento
 
-O proxecto pretende empregar tecnoloxías nativas de Android, con Kotlin e Jetpack Compose. A estrutura definitiva e as decisións de implementación documentaranse a medida que se consoliden.
+A aplicación emprega Kotlin e Jetpack Compose. A integración continua executa as probas unitarias e compila a variante Android de depuración en cada cambio de `main` ou solicitude de integración. Aínda non se incorporaron datos reais de liñas nin horarios.
 
 ## Licenza
 
