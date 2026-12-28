@@ -26,6 +26,17 @@ class UrbanRouteCatalogTest {
     """.trimIndent()
 
     @Test
+    fun parsesThePublishedUrbanAsset() {
+        val asset = java.io.File("src/main/assets/ourense/urban-routes.json")
+        val catalog = UrbanRouteCatalog.parse(asset.readText())
+
+        assertEquals(16, catalog.lines.size)
+        assertEquals(32, catalog.routeFor("L12")!!.serviceTrips.size)
+        assertEquals(0, catalog.routeFor("L12")!!.directions.size)
+        assertEquals(2, catalog.routeFor("L4")!!.directions.size)
+    }
+
+    @Test
     fun parsesDirectionsAndOrderedStops() {
         val catalog = UrbanRouteCatalog.parse(fixture)
         val route = catalog.routeFor("L7")

@@ -39,13 +39,13 @@ O ficheiro `app/src/main/assets/ourense/urban-routes.json` contén 15 liñas con
 
 As secuencias proceden das fichas dinámicas oficiais de Avanza consultadas o 28-12-2026. A aplicación permite abrir o detalle e consultar a orde das paradas. Non hai coordenadas nin tempos de paso por parada neste conxunto de datos. Para a L12 incorpóranse as 32 saídas laborables e a descrición do seu patrón; non se presenta como un itinerario continuo nin se extrapolan horarios a sábados, domingos ou festivos.
 
-As liñas 14A e 14B son servizos nocturnos Moucho Bus e non deben tratarse como liñas diúrnas. A ficha da L5 mostraba un aviso de desvío por obras na estrada do Seminario cando se consultou: a secuencia importada reflicte ese itinerario publicado e debe revisarse antes de presentala como percorrido normal. A ficha dinámica actual da liña 3 publica unha secuencia de ida e outra de volta, xa importadas. A L12 require un modelo de expedicións/patrones, non unha única ruta lineal.
+As liñas 14A e 14B son servizos nocturnos Moucho Bus e non deben tratarse como liñas diúrnas. A ficha da L5 mostraba un aviso de desvío por obras na estrada do Seminario cando se consultou: a secuencia importada reflicte ese itinerario publicado e debe revisarse antes de presentala como percorrido normal. A ficha dinámica actual da liña 3 publica unha secuencia de ida e outra de volta, xa importadas. A L12 está modelada como expedicións e patróns separados, non como unha única ruta lineal.
 
-As fichas poden cambiar por avisos e desvíos temporais. Antes de publicar unha versión estable hai que volver contrastar cada secuencia e documentar os avisos activos.
+As fichas poden cambiar por avisos e desvíos temporais. A L12 tiña avisos especiais de Nadal e desvíos para o 31-12-2026 na consulta do 28-12-2026; son información temporal e non deben conservarse como avisos activos despois da súa data. Antes de publicar unha versión estable hai que volver contrastar cada secuencia e documentar os avisos activos.
 
 ## Horarios
 
-Non se incorporan aínda expedicións horarias. As fichas actuais amosan as horas como saídas desde a cabeceira, non como pasos exactos polas paradas intermedias. Algúns PDF descargables dispoñibles teñen unha data de publicación anterior e non se consideran suficientes para afirmar que o calendario completo segue vixente.
+De momento só se incorporan as 32 expedicións laborables da L12. As fichas actuais amosan as horas como saídas desde a cabeceira ou como expedicións cun patrón, non como pasos exactos polas paradas intermedias. Non se incorporan aínda os calendarios de sábados, domingos ou festivos, nin os horarios completos das outras liñas. Algúns PDF descargables dispoñibles teñen unha data de publicación anterior e non se consideran suficientes para afirmar que o calendario completo segue vixente.
 
 O modelo futuro debe conservar por separado laborables, venres cando se distingan, sábados, domingos/festivos e calendarios especiais, así como as notas asociadas a cada saída.
 
