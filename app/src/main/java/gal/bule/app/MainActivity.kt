@@ -182,11 +182,19 @@ private fun UrbanLineDetail(
                 Text(notice, color = Color(0xFF8A4B08), fontSize = 12.sp, modifier = Modifier.padding(vertical = 6.dp))
             }
             Spacer(Modifier.height(8.dp))
-            Text(
-                "Paradas oficiais · sen horarios de paso estimados",
-                color = Color.Gray,
-                fontSize = 12.sp
-            )
+            if (route.directions.isNotEmpty()) {
+                Text(
+                    "Paradas oficiais · sen horarios de paso estimados",
+                    color = Color.Gray,
+                    fontSize = 12.sp
+                )
+            } else {
+                Text(
+                    "Expedicións e patróns publicados · sen tempos de paso por parada",
+                    color = Color.Gray,
+                    fontSize = 12.sp
+                )
+            }
             LazyColumn(
                 modifier = Modifier.weight(1f),
                 verticalArrangement = Arrangement.spacedBy(12.dp)

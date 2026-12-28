@@ -73,12 +73,13 @@ data class UrbanRouteCatalog(
                                 val trip = tripArray.getJSONObject(tripIndex)
                                 val departureTime = trip.getString("departure_time")
                                 val pattern = trip.getString("pattern").trim()
-                                require(departureTime.matches(Regex("\\\\d{2}:\\\\d{2}")) && pattern.isNotBlank()) {
+                                val dayType = trip.getString("day_type").trim()
+                                require(departureTime.matches(Regex("\\d{2}:\\d{2}")) && pattern.isNotBlank() && dayType.isNotBlank()) {
                                     "A service trip must have a valid departure time and pattern"
                                 }
                                 add(UrbanServiceTrip(
                                     id = trip.getString("id"),
-                                    dayType = trip.getString("day_type"),
+                                    dayType = dayType,
                                     departureTime = departureTime,
                                     pattern = pattern
                                 ))

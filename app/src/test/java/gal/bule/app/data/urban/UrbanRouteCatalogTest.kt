@@ -71,6 +71,11 @@ class UrbanRouteCatalogTest {
         assertEquals(1, route.serviceTrips.size)
         assertEquals("07:45", route.serviceTrips.single().departureTime)
         assertEquals("Fechos · Fonsillón", route.serviceTrips.single().pattern)
+
+        val invalidTime = serviceOnly.replace("\\\"07:45\\\"", "\\\"7:5\\\"")
+        assertThrows(IllegalArgumentException::class.java) {
+            UrbanRouteCatalog.parse(invalidTime)
+        }
     }
 
     @Test
