@@ -18,82 +18,98 @@
     {
       "id": "L1",
       "code": "1",
-      "name": "6º Instituto - Berrocás"
+      "name": "6º Instituto - Berrocás",
+      "source_url": "https://servicios-especiales.avanzagrupo.com/ourense/linea-1"
     },
     {
       "id": "L2",
       "code": "2",
-      "name": "Covadonga - Berrocás"
+      "name": "Covadonga - Berrocás",
+      "source_url": "https://servicios-especiales.avanzagrupo.com/ourense/linea-2"
     },
     {
       "id": "L3",
       "code": "3",
-      "name": "Santa Cruz - Cumial"
+      "name": "Santa Cruz - Cumial",
+      "source_url": "https://servicios-especiales.avanzagrupo.com/ourense/linea-3"
     },
     {
       "id": "L4",
       "code": "4",
-      "name": "Eirasvedras - Seixalbo"
+      "name": "Eirasvedras - Seixalbo",
+      "source_url": "https://servicios-especiales.avanzagrupo.com/ourense/linea-4"
     },
     {
       "id": "L5",
       "code": "5",
-      "name": "Reza - Ceboliño Pobo"
+      "name": "Reza - Ceboliño Pobo",
+      "source_url": "https://servicios-especiales.avanzagrupo.com/ourense/linea-5"
     },
     {
       "id": "L6",
       "code": "6",
-      "name": "Antiga Estación de Autobuses - Curuxeiras"
+      "name": "Antiga Estación de Autobuses - Curuxeiras",
+      "source_url": "https://servicios-especiales.avanzagrupo.com/ourense/linea-6"
     },
     {
       "id": "L7",
       "code": "7",
-      "name": "Cudeiro - A Valenzá"
+      "name": "Cudeiro - A Valenzá",
+      "source_url": "https://servicios-especiales.avanzagrupo.com/ourense/linea-7"
     },
     {
       "id": "L8",
       "code": "8",
-      "name": "Alameda - Milagrosa - Residencia"
+      "name": "Alameda - Milagrosa - Residencia",
+      "source_url": "https://servicios-especiales.avanzagrupo.com/ourense/linea-8"
     },
     {
       "id": "L9",
       "code": "9",
-      "name": "Chavasqueira - Cemiterio Velle"
+      "name": "Chavasqueira - Cemiterio Velle",
+      "source_url": "https://servicios-especiales.avanzagrupo.com/ourense/linea-9"
     },
     {
       "id": "L10",
       "code": "10",
-      "name": "Cabeza de Vaca - Velle"
+      "name": "Cabeza de Vaca - Velle",
+      "source_url": "https://servicios-especiales.avanzagrupo.com/ourense/linea-10"
     },
     {
       "id": "L11",
       "code": "11",
-      "name": "Santa Mariña - O Viso"
+      "name": "Santa Mariña - O Viso",
+      "source_url": "https://servicios-especiales.avanzagrupo.com/ourense/linea-11"
     },
     {
       "id": "L12",
       "code": "12",
-      "name": "Fechos - Fonsillón - Rabo de Galo - Mende"
+      "name": "Fechos - Fonsillón - Rabo de Galo - Mende",
+      "source_url": "https://servicios-especiales.avanzagrupo.com/ourense/linea-12"
     },
     {
       "id": "L13",
       "code": "13",
-      "name": "Universidad Laboral (Cuña) - Palmés"
+      "name": "Universidad Laboral (Cuña) - Palmés",
+      "source_url": "https://servicios-especiales.avanzagrupo.com/ourense/linea-13"
     },
     {
       "id": "L14A",
       "code": "14A",
-      "name": "Valdorregueiro - Universidade Laboral (Cuña)"
+      "name": "Valdorregueiro - Universidade Laboral (Cuña)",
+      "source_url": "https://servicios-especiales.avanzagrupo.com/ourense/linea-14a"
     },
     {
       "id": "L14B",
       "code": "14B",
-      "name": "Antiga Estación Autobús - Berrocás"
+      "name": "Antiga Estación Autobús - Berrocás",
+      "source_url": "https://servicios-especiales.avanzagrupo.com/ourense/linea-14b"
     },
     {
       "id": "L16",
       "code": "16",
-      "name": "Mende - Campus - Mende - Polvorín"
+      "name": "Mende - Campus - Mende - Polvorín",
+      "source_url": "https://servicios-especiales.avanzagrupo.com/ourense/linea-16"
     }
   ]
 }
