@@ -97,14 +97,17 @@ private fun LineCard(line: OfficialUrbanLine) {
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(14.dp)
         ) {
-            Text(
-                line.code,
-                color = Color.White,
-                fontWeight = FontWeight.Bold,
-                fontSize = 15.sp,
-                modifier = Modifier
-                    .padding(vertical = 2.dp)
-            )
+            Card(
+                colors = CardDefaults.cardColors(containerColor = BuleRed)
+            ) {
+                Text(
+                    line.code,
+                    color = Color.White,
+                    fontWeight = FontWeight.Bold,
+                    fontSize = 15.sp,
+                    modifier = Modifier.padding(horizontal = 10.dp, vertical = 7.dp)
+                )
+            }
             Column {
                 Text(line.name, color = BuleInk, fontWeight = FontWeight.SemiBold, fontSize = 15.sp)
                 Text("Percorrido e horarios pendentes", color = Color.Gray, fontSize = 12.sp)
