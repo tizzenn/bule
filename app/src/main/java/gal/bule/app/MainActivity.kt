@@ -206,33 +206,29 @@ private fun UrbanLineDetail(
             ) {
                 if (route.serviceTrips.isNotEmpty()) {
                     item {
-                        Text(
-                            "Saídas publicadas · laborables",
-                            color = BuleRed,
-                            fontWeight = FontWeight.Bold,
-                            fontSize = 18.sp,
-                            modifier = Modifier.padding(top = 12.dp)
-                        )
-                        Text(
-                            "A hora corresponde á expedición indicada, non ao paso por cada parada. Non hai aquí horarios de fin de semana ou festivos.",
-                            color = Color.Gray,
-                            fontSize = 12.sp,
-                            modifier = Modifier.padding(vertical = 6.dp)
-                        )
+                        Text("Saídas publicadas", color = BuleRed, fontWeight = FontWeight.Bold, fontSize = 18.sp, modifier = Modifier.padding(top = 12.dp))
+                        Text("As horas son saídas nas cabeceiras ou expedicións publicadas; non son tempos de paso polas paradas intermedias.", color = Color.Gray, fontSize = 12.sp, modifier = Modifier.padding(vertical = 6.dp))
+                        route.serviceScheduleRetrievedAt?.let { date ->
+                            Text("Fonte horaria consultada: $date", color = Color.Gray, fontSize = 11.sp, modifier = Modifier.padding(bottom = 4.dp))
+                        }
                     }
-                    items(route.serviceTrips, key = { it.id }) { trip ->
-                        Row(
-                            modifier = Modifier.fillMaxWidth().padding(vertical = 7.dp),
-                            verticalAlignment = Alignment.Top,
-                            horizontalArrangement = Arrangement.spacedBy(14.dp)
-                        ) {
+                    route.serviceTrips.groupBy { it.dayType }.forEach { (dayType, trips) ->
+                        item(key = "${route.lineId}-$dayType-header") {
                             Text(
-                                trip.departureTime,
-                                color = BuleRed,
-                                fontWeight = FontWeight.Bold,
-                                fontSize = 17.sp
+                                when (dayType) {
+                                    "weekdays" -> "Laborables"
+                                    "saturdays" -> "Sábados"
+                                    "sundays_holidays" -> "Domingos e festivos"
+                                    else -> dayType
+                                },
+                                color = BuleInk, fontWeight = FontWeight.Bold, fontSize = 16.sp, modifier = Modifier.padding(top = 12.dp)
                             )
-                            Text(trip.pattern, color = BuleInk, fontSize = 14.sp)
+                        }
+                        items(trips, key = { it.id }) { trip ->
+                            Row(modifier = Modifier.fillMaxWidth().padding(vertical = 7.dp), verticalAlignment = Alignment.Top, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+                                Text(trip.departureTime, color = BuleRed, fontWeight = FontWeight.Bold, fontSize = 17.sp)
+                                Text(trip.pattern, color = BuleInk, fontSize = 14.sp)
+                            }
                         }
                     }
                 }

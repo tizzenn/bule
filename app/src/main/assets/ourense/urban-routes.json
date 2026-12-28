@@ -12,7 +12,7 @@
     "Están importados os percorridos das liñas 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14A, 14B e 16.",
     "As liñas 14A e 14B son servizos nocturnos Moucho Bus; non deben confundirse coas liñas diúrnas.",
     "As secuencias indican a orde das paradas publicada pola fonte; non inclúen coordenadas nin tempos de paso.",
-    "Non se importan aínda os horarios completos de todas as liñas: só están incorporadas as 32 expedicións laborables da L12; faltan os calendarios completos e contrastados do resto de servizos.",
+    "Non se importan aínda os horarios completos de todas as liñas: L2 ten calendarios publicados de laborables, sábados e domingos/festivos; L12 ten 32 expedicións laborables; faltan os calendarios completos e contrastados do resto de servizos.",
     "A liña 5 inclúe a secuencia publicada cun aviso de desvío por obras; comprobar a súa vixencia antes de presentar o percorrido como normal.",
     "A liña 3 incorpora o percorrido publicado actualmente en ida e volta; revisar os avisos temporais da ficha antes de cada versión.",
     "A liña 12 incorpora 32 expedicións laborables publicadas; non hai aínda calendario de sábados, domingos ou festivos nin tempos de paso por paradas."
@@ -307,7 +307,935 @@
             "Praza de Covadonga"
           ]
         }
-      ]
+      ],
+      "service_trips": [
+        {
+          "id": "weekday-out-01",
+          "day_type": "weekdays",
+          "departure_time": "06:30",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "weekday-out-02",
+          "day_type": "weekdays",
+          "departure_time": "07:00",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "weekday-out-03",
+          "day_type": "weekdays",
+          "departure_time": "07:30",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "weekday-out-04",
+          "day_type": "weekdays",
+          "departure_time": "08:00",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "weekday-out-05",
+          "day_type": "weekdays",
+          "departure_time": "08:30",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "weekday-out-06",
+          "day_type": "weekdays",
+          "departure_time": "09:00",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "weekday-out-07",
+          "day_type": "weekdays",
+          "departure_time": "09:30",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "weekday-out-08",
+          "day_type": "weekdays",
+          "departure_time": "10:00",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "weekday-out-09",
+          "day_type": "weekdays",
+          "departure_time": "10:30",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "weekday-out-10",
+          "day_type": "weekdays",
+          "departure_time": "11:00",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "weekday-out-11",
+          "day_type": "weekdays",
+          "departure_time": "11:30",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "weekday-out-12",
+          "day_type": "weekdays",
+          "departure_time": "12:00",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "weekday-out-13",
+          "day_type": "weekdays",
+          "departure_time": "12:30",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "weekday-out-14",
+          "day_type": "weekdays",
+          "departure_time": "13:00",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "weekday-out-15",
+          "day_type": "weekdays",
+          "departure_time": "13:30",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "weekday-out-16",
+          "day_type": "weekdays",
+          "departure_time": "14:00",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "weekday-out-17",
+          "day_type": "weekdays",
+          "departure_time": "14:30",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "weekday-out-18",
+          "day_type": "weekdays",
+          "departure_time": "15:00",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "weekday-out-19",
+          "day_type": "weekdays",
+          "departure_time": "15:30",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "weekday-out-20",
+          "day_type": "weekdays",
+          "departure_time": "16:00",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "weekday-out-21",
+          "day_type": "weekdays",
+          "departure_time": "16:30",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "weekday-out-22",
+          "day_type": "weekdays",
+          "departure_time": "17:00",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "weekday-out-23",
+          "day_type": "weekdays",
+          "departure_time": "17:30",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "weekday-out-24",
+          "day_type": "weekdays",
+          "departure_time": "18:00",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "weekday-out-25",
+          "day_type": "weekdays",
+          "departure_time": "18:30",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "weekday-out-26",
+          "day_type": "weekdays",
+          "departure_time": "19:00",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "weekday-out-27",
+          "day_type": "weekdays",
+          "departure_time": "19:30",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "weekday-out-28",
+          "day_type": "weekdays",
+          "departure_time": "20:00",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "weekday-out-29",
+          "day_type": "weekdays",
+          "departure_time": "20:30",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "weekday-out-30",
+          "day_type": "weekdays",
+          "departure_time": "21:00",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "weekday-out-31",
+          "day_type": "weekdays",
+          "departure_time": "21:30",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "weekday-out-32",
+          "day_type": "weekdays",
+          "departure_time": "22:00",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "weekday-in-01",
+          "day_type": "weekdays",
+          "departure_time": "06:45",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "weekday-in-02",
+          "day_type": "weekdays",
+          "departure_time": "07:15",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "weekday-in-03",
+          "day_type": "weekdays",
+          "departure_time": "07:45",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "weekday-in-04",
+          "day_type": "weekdays",
+          "departure_time": "08:15",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "weekday-in-05",
+          "day_type": "weekdays",
+          "departure_time": "08:45",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "weekday-in-06",
+          "day_type": "weekdays",
+          "departure_time": "09:15",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "weekday-in-07",
+          "day_type": "weekdays",
+          "departure_time": "09:45",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "weekday-in-08",
+          "day_type": "weekdays",
+          "departure_time": "10:15",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "weekday-in-09",
+          "day_type": "weekdays",
+          "departure_time": "10:45",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "weekday-in-10",
+          "day_type": "weekdays",
+          "departure_time": "11:15",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "weekday-in-11",
+          "day_type": "weekdays",
+          "departure_time": "11:45",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "weekday-in-12",
+          "day_type": "weekdays",
+          "departure_time": "12:15",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "weekday-in-13",
+          "day_type": "weekdays",
+          "departure_time": "12:45",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "weekday-in-14",
+          "day_type": "weekdays",
+          "departure_time": "13:15",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "weekday-in-15",
+          "day_type": "weekdays",
+          "departure_time": "13:45",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "weekday-in-16",
+          "day_type": "weekdays",
+          "departure_time": "14:15",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "weekday-in-17",
+          "day_type": "weekdays",
+          "departure_time": "14:45",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "weekday-in-18",
+          "day_type": "weekdays",
+          "departure_time": "15:15",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "weekday-in-19",
+          "day_type": "weekdays",
+          "departure_time": "15:45",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "weekday-in-20",
+          "day_type": "weekdays",
+          "departure_time": "16:15",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "weekday-in-21",
+          "day_type": "weekdays",
+          "departure_time": "16:45",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "weekday-in-22",
+          "day_type": "weekdays",
+          "departure_time": "17:15",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "weekday-in-23",
+          "day_type": "weekdays",
+          "departure_time": "17:45",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "weekday-in-24",
+          "day_type": "weekdays",
+          "departure_time": "18:15",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "weekday-in-25",
+          "day_type": "weekdays",
+          "departure_time": "18:45",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "weekday-in-26",
+          "day_type": "weekdays",
+          "departure_time": "19:15",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "weekday-in-27",
+          "day_type": "weekdays",
+          "departure_time": "19:45",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "weekday-in-28",
+          "day_type": "weekdays",
+          "departure_time": "20:15",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "weekday-in-29",
+          "day_type": "weekdays",
+          "departure_time": "20:45",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "weekday-in-30",
+          "day_type": "weekdays",
+          "departure_time": "21:15",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "weekday-in-31",
+          "day_type": "weekdays",
+          "departure_time": "21:45",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "weekday-in-32",
+          "day_type": "weekdays",
+          "departure_time": "22:15",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "saturday-out-01",
+          "day_type": "saturdays",
+          "departure_time": "07:00",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "saturday-out-02",
+          "day_type": "saturdays",
+          "departure_time": "07:40",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "saturday-out-03",
+          "day_type": "saturdays",
+          "departure_time": "08:20",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "saturday-out-04",
+          "day_type": "saturdays",
+          "departure_time": "09:00",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "saturday-out-05",
+          "day_type": "saturdays",
+          "departure_time": "09:40",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "saturday-out-06",
+          "day_type": "saturdays",
+          "departure_time": "10:20",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "saturday-out-07",
+          "day_type": "saturdays",
+          "departure_time": "11:00",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "saturday-out-08",
+          "day_type": "saturdays",
+          "departure_time": "11:40",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "saturday-out-09",
+          "day_type": "saturdays",
+          "departure_time": "12:20",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "saturday-out-10",
+          "day_type": "saturdays",
+          "departure_time": "13:00",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "saturday-out-11",
+          "day_type": "saturdays",
+          "departure_time": "13:40",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "saturday-out-12",
+          "day_type": "saturdays",
+          "departure_time": "14:20",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "saturday-out-13",
+          "day_type": "saturdays",
+          "departure_time": "15:00",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "saturday-out-14",
+          "day_type": "saturdays",
+          "departure_time": "15:40",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "saturday-out-15",
+          "day_type": "saturdays",
+          "departure_time": "16:20",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "saturday-out-16",
+          "day_type": "saturdays",
+          "departure_time": "17:00",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "saturday-out-17",
+          "day_type": "saturdays",
+          "departure_time": "17:40",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "saturday-out-18",
+          "day_type": "saturdays",
+          "departure_time": "18:20",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "saturday-out-19",
+          "day_type": "saturdays",
+          "departure_time": "19:00",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "saturday-out-20",
+          "day_type": "saturdays",
+          "departure_time": "19:40",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "saturday-out-21",
+          "day_type": "saturdays",
+          "departure_time": "20:20",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "saturday-out-22",
+          "day_type": "saturdays",
+          "departure_time": "21:00",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "saturday-out-23",
+          "day_type": "saturdays",
+          "departure_time": "21:40",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "saturday-in-01",
+          "day_type": "saturdays",
+          "departure_time": "07:00",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "saturday-in-02",
+          "day_type": "saturdays",
+          "departure_time": "07:40",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "saturday-in-03",
+          "day_type": "saturdays",
+          "departure_time": "08:20",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "saturday-in-04",
+          "day_type": "saturdays",
+          "departure_time": "09:00",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "saturday-in-05",
+          "day_type": "saturdays",
+          "departure_time": "09:40",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "saturday-in-06",
+          "day_type": "saturdays",
+          "departure_time": "10:20",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "saturday-in-07",
+          "day_type": "saturdays",
+          "departure_time": "11:00",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "saturday-in-08",
+          "day_type": "saturdays",
+          "departure_time": "11:40",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "saturday-in-09",
+          "day_type": "saturdays",
+          "departure_time": "12:20",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "saturday-in-10",
+          "day_type": "saturdays",
+          "departure_time": "13:00",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "saturday-in-11",
+          "day_type": "saturdays",
+          "departure_time": "13:40",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "saturday-in-12",
+          "day_type": "saturdays",
+          "departure_time": "14:20",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "saturday-in-13",
+          "day_type": "saturdays",
+          "departure_time": "15:00",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "saturday-in-14",
+          "day_type": "saturdays",
+          "departure_time": "15:40",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "saturday-in-15",
+          "day_type": "saturdays",
+          "departure_time": "16:20",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "saturday-in-16",
+          "day_type": "saturdays",
+          "departure_time": "17:00",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "saturday-in-17",
+          "day_type": "saturdays",
+          "departure_time": "17:40",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "saturday-in-18",
+          "day_type": "saturdays",
+          "departure_time": "18:20",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "saturday-in-19",
+          "day_type": "saturdays",
+          "departure_time": "19:00",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "saturday-in-20",
+          "day_type": "saturdays",
+          "departure_time": "19:40",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "saturday-in-21",
+          "day_type": "saturdays",
+          "departure_time": "20:20",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "saturday-in-22",
+          "day_type": "saturdays",
+          "departure_time": "21:00",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "saturday-in-23",
+          "day_type": "saturdays",
+          "departure_time": "21:40",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "sunday-out-01",
+          "day_type": "sundays_holidays",
+          "departure_time": "07:40",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "sunday-in-01",
+          "day_type": "sundays_holidays",
+          "departure_time": "07:40",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "sunday-out-02",
+          "day_type": "sundays_holidays",
+          "departure_time": "08:20",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "sunday-in-02",
+          "day_type": "sundays_holidays",
+          "departure_time": "08:20",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "sunday-out-03",
+          "day_type": "sundays_holidays",
+          "departure_time": "09:00",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "sunday-in-03",
+          "day_type": "sundays_holidays",
+          "departure_time": "09:00",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "sunday-out-04",
+          "day_type": "sundays_holidays",
+          "departure_time": "09:40",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "sunday-in-04",
+          "day_type": "sundays_holidays",
+          "departure_time": "09:40",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "sunday-out-05",
+          "day_type": "sundays_holidays",
+          "departure_time": "10:20",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "sunday-in-05",
+          "day_type": "sundays_holidays",
+          "departure_time": "10:20",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "sunday-out-06",
+          "day_type": "sundays_holidays",
+          "departure_time": "11:00",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "sunday-in-06",
+          "day_type": "sundays_holidays",
+          "departure_time": "11:00",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "sunday-out-07",
+          "day_type": "sundays_holidays",
+          "departure_time": "11:40",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "sunday-in-07",
+          "day_type": "sundays_holidays",
+          "departure_time": "11:40",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "sunday-out-08",
+          "day_type": "sundays_holidays",
+          "departure_time": "12:20",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "sunday-in-08",
+          "day_type": "sundays_holidays",
+          "departure_time": "12:20",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "sunday-out-09",
+          "day_type": "sundays_holidays",
+          "departure_time": "13:00",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "sunday-in-09",
+          "day_type": "sundays_holidays",
+          "departure_time": "13:00",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "sunday-out-10",
+          "day_type": "sundays_holidays",
+          "departure_time": "13:40",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "sunday-in-10",
+          "day_type": "sundays_holidays",
+          "departure_time": "13:40",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "sunday-out-11",
+          "day_type": "sundays_holidays",
+          "departure_time": "14:20",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "sunday-in-11",
+          "day_type": "sundays_holidays",
+          "departure_time": "14:20",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "sunday-out-12",
+          "day_type": "sundays_holidays",
+          "departure_time": "15:00",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "sunday-in-12",
+          "day_type": "sundays_holidays",
+          "departure_time": "15:00",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "sunday-out-13",
+          "day_type": "sundays_holidays",
+          "departure_time": "15:40",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "sunday-in-13",
+          "day_type": "sundays_holidays",
+          "departure_time": "15:40",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "sunday-out-14",
+          "day_type": "sundays_holidays",
+          "departure_time": "16:20",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "sunday-in-14",
+          "day_type": "sundays_holidays",
+          "departure_time": "16:20",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "sunday-out-15",
+          "day_type": "sundays_holidays",
+          "departure_time": "17:00",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "sunday-in-15",
+          "day_type": "sundays_holidays",
+          "departure_time": "17:00",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "sunday-out-16",
+          "day_type": "sundays_holidays",
+          "departure_time": "17:40",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "sunday-in-16",
+          "day_type": "sundays_holidays",
+          "departure_time": "17:40",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "sunday-out-17",
+          "day_type": "sundays_holidays",
+          "departure_time": "18:20",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "sunday-in-17",
+          "day_type": "sundays_holidays",
+          "departure_time": "18:20",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "sunday-out-18",
+          "day_type": "sundays_holidays",
+          "departure_time": "19:00",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "sunday-in-18",
+          "day_type": "sundays_holidays",
+          "departure_time": "19:00",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "sunday-out-19",
+          "day_type": "sundays_holidays",
+          "departure_time": "19:40",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "sunday-in-19",
+          "day_type": "sundays_holidays",
+          "departure_time": "19:40",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "sunday-out-20",
+          "day_type": "sundays_holidays",
+          "departure_time": "20:20",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "sunday-in-20",
+          "day_type": "sundays_holidays",
+          "departure_time": "20:20",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "sunday-out-21",
+          "day_type": "sundays_holidays",
+          "departure_time": "21:00",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "sunday-in-21",
+          "day_type": "sundays_holidays",
+          "departure_time": "21:00",
+          "pattern": "Volta · Berrocás → Covadonga"
+        },
+        {
+          "id": "sunday-out-22",
+          "day_type": "sundays_holidays",
+          "departure_time": "21:40",
+          "pattern": "Ida · Covadonga → Berrocás"
+        },
+        {
+          "id": "sunday-in-22",
+          "day_type": "sundays_holidays",
+          "departure_time": "21:40",
+          "pattern": "Volta · Berrocás → Covadonga"
+        }
+      ],
+      "service_schedule_source_url": "https://ourense.avanzagrupo.com/documents/d/ourense/web_folleto-a6_bus-urbano-ourense_13042026_comprimido",
+      "service_schedule_retrieved_at": "2026-12-28"
     },
     {
       "line_id": "L8",

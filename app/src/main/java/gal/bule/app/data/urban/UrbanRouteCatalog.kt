@@ -17,6 +17,8 @@ data class UrbanLineRoute(
     val serviceType: String? = null,
     val temporaryNotice: String? = null,
     val temporaryNoticeExpiresAt: String? = null,
+    val serviceScheduleSourceUrl: String? = null,
+    val serviceScheduleRetrievedAt: String? = null,
     val serviceTrips: List<UrbanServiceTrip> = emptyList()
 )
 
@@ -108,6 +110,8 @@ data class UrbanRouteCatalog(
                             serviceType = line.optString("service_type").takeIf { it.isNotBlank() && it != "null" },
                             temporaryNotice = line.optString("temporary_notice").takeIf { it.isNotBlank() && it != "null" },
                             temporaryNoticeExpiresAt = line.optString("temporary_notice_expires_at").takeIf { it.isNotBlank() && it != "null" },
+                            serviceScheduleSourceUrl = line.optString("service_schedule_source_url").takeIf { it.isNotBlank() && it != "null" },
+                            serviceScheduleRetrievedAt = line.optString("service_schedule_retrieved_at").takeIf { it.isNotBlank() && it != "null" },
                             serviceTrips = serviceTrips
                         )
                     )

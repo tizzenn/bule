@@ -34,6 +34,12 @@ class UrbanRouteCatalogTest {
         assertEquals(32, catalog.routeFor("L12")!!.serviceTrips.size)
         assertEquals(0, catalog.routeFor("L12")!!.directions.size)
         assertEquals(2, catalog.routeFor("L4")!!.directions.size)
+        val line2 = catalog.routeFor("L2")!!
+        assertEquals(32, line2.serviceTrips.count { it.dayType == "weekdays" && it.pattern == "Ida · Covadonga → Berrocás" })
+        assertEquals(32, line2.serviceTrips.count { it.dayType == "weekdays" && it.pattern == "Volta · Berrocás → Covadonga" })
+        assertEquals(46, line2.serviceTrips.count { it.dayType == "saturdays" })
+        assertEquals(44, line2.serviceTrips.count { it.dayType == "sundays_holidays" })
+        assertEquals("2026-12-28", line2.serviceScheduleRetrievedAt)
     }
 
     @Test

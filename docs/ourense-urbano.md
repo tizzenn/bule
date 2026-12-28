@@ -45,9 +45,9 @@ As fichas poden cambiar por avisos e desvíos temporais. A L12 tiña un aviso de
 
 ## Horarios
 
-De momento só se incorporan as 32 expedicións laborables da L12. As fichas actuais amosan as horas como saídas desde a cabeceira ou como expedicións cun patrón, non como pasos exactos polas paradas intermedias. Non se incorporan aínda os calendarios de sábados, domingos ou festivos, nin os horarios completos das outras liñas. Algúns PDF descargables dispoñibles teñen unha data de publicación anterior e non se consideran suficientes para afirmar que o calendario completo segue vixente.
+A L2 incorpora as saídas completas de laborables, sábados e domingos/festivos do folleto oficial de Avanza publicado en abril de 2026. A ficha dinámica actual segue mostrando tres tipos de día e 32 saídas laborables, en concordancia co calendario importado. A L12 incorpora as 32 expedicións laborables publicadas coa súa descrición de patrón. As horas da L2 son saídas nas cabeceiras; as da L12 identifican expedicións e patróns. Ningunha delas representa tempos exactos de paso polas paradas intermedias. Non se incorporan aínda os horarios completos das outras liñas. Algúns PDF descargables dispoñibles teñen unha data de publicación anterior e non se consideran suficientes para afirmar que o calendario completo segue vixente.
 
-O modelo futuro debe conservar por separado laborables, venres cando se distingan, sábados, domingos/festivos e calendarios especiais, así como as notas asociadas a cada saída.
+O modelo conserva por separado laborables, sábados e domingos/festivos, así como a dirección asociada a cada saída. Cómpre revisar o folleto de abril de 2026 fronte ás fichas dinámicas antes dunha publicación estable e actualizar os datos cando Avanza modifique os calendarios.
 
 ## Fonte secundaria: mOUbil / Concello de Ourense
 
@@ -74,7 +74,8 @@ mOUbil empregarase como contraste e posible fonte complementaria cando se confir
 - [ ] Resolver a estrutura de ramais da liña 3.
 - [ ] Completar o calendario da L12 para sábados, domingos e festivos e contrastar a validez dos patróns.
 - [ ] Aclarar se existe a liña 15 e obter o seu percorrido se corresponde.
-- [ ] Importar expedicións completas e actuais por tipo de día.
+- [x] Importar horarios da L2 por tipo de día desde o folleto oficial de abril de 2026; pendente de nova validación antes dunha versión estable.
+- [ ] Importar expedicións completas e actuais das outras liñas por tipo de día.
 - [ ] Incorporar avisos e resolver cambios temporais.
 - [ ] Engadir coordenadas, mapa, busca de paradas e planificación de viaxes.
 
