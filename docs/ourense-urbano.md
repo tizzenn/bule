@@ -4,17 +4,32 @@ O primeiro obxectivo funcional de Bule é o autobús urbano de Ourense. A cobert
 
 ## Fonte pública principal: Avanza Ourense
 
-A fonte inicial de datos é a web oficial de [Avanza Ourense](https://ourense.avanzagrupo.com/gl/inicio), que publica o catálogo de liñas e fichas individuais con percorridos, paradas, horarios por tipo de día e avisos.
+A fonte inicial de datos é a web oficial de [Avanza Ourense](https://servicios-especiales.avanzagrupo.com/ourense), que publica o catálogo de liñas e fichas individuais con percorridos, paradas, horarios por tipo de día e avisos.
 
-O catálogo incorporado en `app/src/main/assets/ourense/urban-lines.json` reproduce as 16 entradas visibles na páxina pública de liñas e horarios consultada o 28-12-2026: 1–13, 14A, 14B e 16. Este primeiro ficheiro é só un catálogo de identificación: non inclúe aínda paradas nin expedicións horarias.
+O catálogo incorporado en `app/src/main/assets/ourense/urban-lines.json` reproduce as 16 entradas visibles na páxina pública consultada o 28-12-2026. Este catálogo identifica liñas, pero non representa por si só unha cobertura completa validada.
 
 ### Discrepancia pendente sobre o número de liñas
 
-A páxina actual de liñas e horarios de Avanza indica 16 liñas dispoñibles e amosa as 16 entradas anteriores. Porén, o centro de axuda oficial, actualizado o 21-07-2026, afirma que hai 18 liñas: 16 diúrnas (1–13 e 15–16) máis as dúas nocturnas 14A e 14B. Esa descrición implica unha liña 15 que non aparece no selector actual, mentres que o catálogo visible inclúe as nocturnas.
+A páxina actual de liñas e horarios indica 16 liñas: 1–13, 14A, 14B e 16. Porén, o centro de axuda oficial, actualizado o 21-07-2026, afirma que hai 18 liñas: 16 diúrnas (1–13 e 15–16) máis as dúas nocturnas 14A e 14B. Esa descrición implica unha liña 15 que non aparece no selector actual.
 
-Non se engade unha liña 15 nin se elimina ningunha entrada ata aclarar a discrepancia con Avanza ou cunha fonte municipal actualizada. O número 16 do catálogo describe unicamente as entradas visibles na web consultada, non unha cobertura completa validada da rede.
+Non se engade unha liña 15 nin se elimina ningunha entrada ata aclarar a discrepancia con Avanza ou cunha fonte municipal actualizada.
 
-Cada ficha de liña debe extraerse e validarse individualmente. Os avisos teñen prioridade sobre a ficha estática cando modifican temporalmente un percorrido, unha parada ou un horario.
+## Percorridos importados
+
+O ficheiro `app/src/main/assets/ourense/urban-routes.json` contén secuencias de paradas para as liñas 7 e 16, separadas por sentido:
+
+- L7: 29 paradas de ida e 29 de volta.
+- L16: 30 paradas de ida e 31 de volta.
+
+As secuencias foron transcritas das fichas dinámicas oficiais de Avanza consultadas o 28-12-2026. A aplicación permite abrir o detalle e consultar a orde das paradas. Non hai coordenadas nin tempos de paso por parada neste conxunto de datos.
+
+As fichas poden cambiar por avisos e desvíos temporais. Antes de publicar unha versión estable hai que volver contrastar cada secuencia e documentar os avisos activos.
+
+## Horarios
+
+Non se incorporan aínda expedicións horarias. As fichas actuais amosan as horas como saídas desde a cabeceira, non como pasos exactos polas paradas intermedias. Algúns PDF descargables dispoñibles teñen unha data de publicación anterior e non se consideran suficientes para afirmar que o calendario completo segue vixente.
+
+O modelo futuro debe conservar por separado laborables, venres cando se distingan, sábados, domingos/festivos e calendarios especiais, así como as notas asociadas a cada saída.
 
 ## Fonte secundaria: mOUbil / Concello de Ourense
 
@@ -28,32 +43,19 @@ A integración depende de confirmar o host da API, os mecanismos de autenticaci�
 
 mOUbil empregarase como contraste e posible fonte complementaria cando se confirme o acceso autorizado.
 
-## Regras do horario urbano
-
-O modelo conserva por separado:
-
-- laborables;
-- venres, cando a fonte os distinga;
-- sábados;
-- domingos e festivos;
-- tempada alta ou calendarios especiais, cando estean publicados.
-
-Tamén conserva sentido de ida/volta e a distinción entre hora publicada de saída da cabeceira e paso por parada. Unha saída de cabeceira non se transformará nunha hora exacta de paso polas paradas intermedias.
-
 ## Estado
 
-- [x] Modelo urbano específico.
-- [x] Cliente HTTP configurable para os tres recursos coñecidos de mOUbil.
+- [x] Modelo urbano específico e cliente HTTP configurable para mOUbil.
 - [x] Catálogo das 16 entradas visibles na páxina actual de Avanza.
-- [x] Discrepancia entre o catálogo web e o centro de axuda documentada, sen inventar a liña 15.
-- [x] Lectura do catálogo JSON na pantalla inicial.
-- [x] Tratamento explícito de erros de autenticación mOUbil.
+- [x] Discrepancia entre o catálogo web e o centro de axuda documentada.
+- [x] Percorridos de ida e volta importados para as liñas 7 e 16.
+- [x] Pantalla de detalle con orde de paradas para as liñas 7 e 16.
 - [ ] Aclarar con Avanza/Concello a situación da liña 15 e a cobertura oficial actual.
 - [ ] Revisar e documentar as condicións de reutilización dos datos de Avanza.
-- [ ] Importar e validar as paradas e os dous sentidos de cada liña.
-- [ ] Importar expedicións por tipo de día e calendario.
+- [ ] Contrastar os percorridos importados cos avisos e co Concello/mOUbil.
+- [ ] Importar e validar as restantes liñas.
+- [ ] Importar expedicións completas e actuais por tipo de día.
 - [ ] Incorporar avisos e resolver cambios temporais.
-- [ ] Contrastar os datos co Concello/mOUbil.
-- [ ] Desenvolver detalle de liña, mapa, busca de paradas e horarios.
+- [ ] Engadir coordenadas, mapa, busca de paradas e planificación de viaxes.
 
-Non se introducirán horarios de demostración como se fosen datos reais. O catálogo actual non debe interpretarse como unha base de datos de servizo completa.
+Non se introducirán horarios de demostración como se fosen datos reais.
