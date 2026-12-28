@@ -57,7 +57,7 @@ class UrbanRouteCatalogTest {
     fun parsesOptionalServiceMetadata() {
         val withMetadata = fixture.replace(
             "\"source_url\": \"https://example.org/l7\"",
-            "\"source_url\": \"https://example.org/l7\", \"service_type\": \"night_moucho_bus\", \"temporary_notice\": \"Diversion temporal\""
+            "\"source_url\": \"https://example.org/l7\", \"service_type\": \"night_moucho_bus\", \"temporary_notice\": \"Diversion temporal\", \"temporary_notice_expires_at\": \"2026-12-31\""
         )
         val route = UrbanRouteCatalog.parse(withMetadata).routeFor("L7")!!
 
