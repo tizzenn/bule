@@ -11,6 +11,8 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.MaterialTheme
@@ -23,6 +25,8 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import gal.bule.app.data.urban.OfficialUrbanLine
+import gal.bule.app.data.urban.UrbanLineCatalog
 
 private val BuleRed = Color(0xFFE5232E)
 private val BuleInk = Color(0xFF171717)
@@ -30,20 +34,20 @@ private val BuleInk = Color(0xFF171717)
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        val urbanLines = assets.open("ourense/urban-lines.json").bufferedReader().use {
+            UrbanLineCatalog.parse(it.readText()).lines
+        }
         setContent {
             MaterialTheme {
-                BuleHome()
+                BuleHome(urbanLines)
             }
         }
     }
 }
 
 @Composable
-private fun BuleHome() {
-    Surface(
-        modifier = Modifier.fillMaxSize(),
-        color = Color(0xFFF7F7F7)
-    ) {
+private fun BuleHome(lines: List<OfficialUrbanLine>) {
+    Surface(modifier = Modifier.fillMaxSize(), color = Color(0xFFF7F7F7)) {
         Column(modifier = Modifier.padding(horizontal = 20.dp, vertical = 24.dp)) {
             Row(
                 modifier = Modifier.fillMaxWidth(),
@@ -56,31 +60,25 @@ private fun BuleHome() {
                 }
                 Text("OURENSE", color = BuleRed, fontWeight = FontWeight.Bold)
             }
-            Spacer(Modifier.height(28.dp))
+            Spacer(Modifier.height(22.dp))
             Text("Ourense urbano", color = BuleInk, fontSize = 22.sp, fontWeight = FontWeight.Bold)
-            Spacer(Modifier.height(4.dp))
-            Text("Comezamos polo servizo urbano da cidade.", color = Color.DarkGray, fontSize = 14.sp)
-            Spacer(Modifier.height(16.dp))
-            Card(
-                modifier = Modifier.fillMaxWidth(),
-                colors = CardDefaults.cardColors(containerColor = Color.White)
+            Text(
+                "${lines.size} liñas no catálogo oficial de Avanza",
+                color = Color.DarkGray,
+                fontSize = 14.sp
+            )
+            Spacer(Modifier.height(12.dp))
+            LazyColumn(
+                modifier = Modifier.weight(1f),
+                verticalArrangement = Arrangement.spacedBy(8.dp)
             ) {
-                Column(Modifier.padding(18.dp)) {
-                    Text("Liñas e paradas", fontWeight = FontWeight.SemiBold, fontSize = 17.sp)
-                    Spacer(Modifier.height(6.dp))
-                    Text(
-                        "Estamos a preparar a importación dos datos oficiais de mOUbil e o contraste cos horarios públicos de Avanza.",
-                        color = Color.Gray
-                    )
+                items(lines, key = { it.id }) { line ->
+                    LineCard(line)
                 }
             }
-            Spacer(Modifier.height(24.dp))
-            Text("Estado dos datos", color = BuleInk, fontSize = 19.sp, fontWeight = FontWeight.Bold)
             Spacer(Modifier.height(10.dp))
-            CoverageCard("Autobús urbano de Ourense", "Prioridade de desenvolvemento", "En preparación")
-            Spacer(Modifier.weight(1f))
             Text(
-                "Os horarios só se publicarán cando estean contrastados coa súa fonte.",
+                "Catálogo de liñas incorporado. Percorridos detallados, paradas e horarios: en proceso de importación e contraste.",
                 color = Color.Gray,
                 fontSize = 12.sp
             )
@@ -89,21 +87,28 @@ private fun BuleHome() {
 }
 
 @Composable
-private fun CoverageCard(place: String, description: String, status: String) {
+private fun LineCard(line: OfficialUrbanLine) {
     Card(
         modifier = Modifier.fillMaxWidth(),
         colors = CardDefaults.cardColors(containerColor = Color.White)
     ) {
         Row(
-            modifier = Modifier.padding(16.dp).fillMaxWidth(),
-            horizontalArrangement = Arrangement.SpaceBetween,
-            verticalAlignment = Alignment.CenterVertically
+            modifier = Modifier.padding(horizontal = 14.dp, vertical = 12.dp).fillMaxWidth(),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(14.dp)
         ) {
+            Text(
+                line.code,
+                color = Color.White,
+                fontWeight = FontWeight.Bold,
+                fontSize = 15.sp,
+                modifier = Modifier
+                    .padding(vertical = 2.dp)
+            )
             Column {
-                Text(place, color = BuleInk, fontWeight = FontWeight.Bold, fontSize = 17.sp)
-                Text(description, color = Color.Gray, fontSize = 13.sp)
+                Text(line.name, color = BuleInk, fontWeight = FontWeight.SemiBold, fontSize = 15.sp)
+                Text("Percorrido e horarios pendentes", color = Color.Gray, fontSize = 12.sp)
             }
-            Text(status, color = BuleRed, fontSize = 12.sp, fontWeight = FontWeight.SemiBold)
         }
     }
 }
