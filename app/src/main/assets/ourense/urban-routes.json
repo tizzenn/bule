@@ -9,9 +9,11 @@
   },
   "dataset_status": "partial_routes_no_timetables",
   "limitations": [
-    "Só están importados os percorridos das liñas 7 e 16.",
+    "Só están importados os percorridos das liñas 1, 2, 7, 8, 14A, 14B e 16.",
+    "As liñas 14A e 14B son servizos nocturnos Moucho Bus; non deben confundirse coas liñas diúrnas.",
     "As secuencias indican a orde das paradas publicada pola fonte; non inclúen coordenadas nin tempos de paso.",
-    "Non se importan horarios nesta versión: os extractos dispoñibles non permiten confirmar un calendario completo e vixente."
+    "Non se importan horarios nesta versión: os extractos dispoñibles non permiten confirmar un calendario completo e vixente.",
+    "A liña 3 non se incorpora aínda porque a extracción publicada presenta unha secuencia complexa con ramais/variantes que require revisión."
   ],
   "lines": [
     {
@@ -173,6 +175,322 @@
             "Rúa Lonia nº 12",
             "Rúa Lonia nº 32",
             "Rúa Lonia nº 39 - Cruz. Oira"
+          ]
+        }
+      ]
+    },
+    {
+      "line_id": "L1",
+      "source_url": "https://servicios-especiales.avanzagrupo.com/ourense/linea-1",
+      "directions": [
+        {
+          "id": "outbound",
+          "label": "Ida",
+          "origin": "6º Instituto",
+          "destination": "Gardería Berrocás",
+          "stops": [
+            "6º Instituto",
+            "Rúa do Vinteún",
+            "Avda. Santiago - Cruz. Oira",
+            "Avda. Santiago nº 83",
+            "Avda. Santiago nº 53",
+            "Praza da Mariña",
+            "I.E.S. 12 de Outubro (Vicente Risco)",
+            "Vicente Risco (Rotonda Av. Marín)",
+            "Ponte Nova (Curros Enríquez)",
+            "Curros Enríquez",
+            "Xoán XXIII (Abanca)",
+            "Progreso",
+            "Alameda",
+            "Xardín do Posío",
+            "Rúa da Coruña",
+            "Ramón Puga nº 14",
+            "Residencia",
+            "Ramón Puga nº 86",
+            "Carlos Velo",
+            "Rúa Antonio Román",
+            "Gardería Berrocás"
+          ]
+        },
+        {
+          "id": "inbound",
+          "label": "Volta",
+          "origin": "Gardería Berrocás",
+          "destination": "6º Instituto",
+          "stops": [
+            "Gardería Berrocás",
+            "Carlos Velo",
+            "Ramón Puga nº 87",
+            "Residencia",
+            "José Cornide",
+            "Nosa Sra. da Saínza",
+            "Rúa da Coruña",
+            "Xardín do Posío",
+            "Alameda",
+            "Xoán XXIII nº 7",
+            "Parque San Lázaro",
+            "Curros Enríquez",
+            "Vicente Risco",
+            "Parque da Ponte",
+            "Praza da Mariña",
+            "Avda. Santiago nº 40",
+            "Avda. Santiago nº 90",
+            "Avda. Santiago - Cruz. Oira",
+            "Rúa do Vinteún",
+            "6º Instituto"
+          ]
+        }
+      ]
+    },
+    {
+      "line_id": "L2",
+      "source_url": "https://servicios-especiales.avanzagrupo.com/ourense/linea-2",
+      "directions": [
+        {
+          "id": "outbound",
+          "label": "Ida",
+          "origin": "Praza de Covadonga",
+          "destination": "Gardería Berrocás",
+          "stops": [
+            "Praza de Covadonga",
+            "Rúa Júpiter",
+            "Rúa Zaragoza",
+            "Avda. Santiago - Cruz. Oira",
+            "Avda. Santiago nº 83",
+            "Avda. Santiago nº 53",
+            "Praza da Mariña",
+            "12 de Outubro",
+            "Vicente Risco",
+            "Ponte Nova",
+            "Curros Enríquez",
+            "Xoán XXIII (Abanca)",
+            "Progreso",
+            "Alameda",
+            "Xardín do Posío",
+            "Rúa da Coruña",
+            "Ramón Puga nº 14",
+            "Residencia",
+            "Ramón Puga nº 86",
+            "Carlos Velo",
+            "Rúa Antonio Román",
+            "Gardería Berrocás"
+          ]
+        },
+        {
+          "id": "inbound",
+          "label": "Volta",
+          "origin": "Gardería Berrocás",
+          "destination": "Praza de Covadonga",
+          "stops": [
+            "Gardería Berrocás",
+            "Carlos Velo",
+            "Ramón Puga nº 87",
+            "Residencia",
+            "José Cornide",
+            "Nosa Sra. da Saínza",
+            "Rúa da Coruña",
+            "Xardín do Posío",
+            "Alameda",
+            "Xoán XXIII nº 7",
+            "Parque San Lázaro",
+            "Curros Enríquez",
+            "Vicente Risco",
+            "Parque da Ponte",
+            "Praza da Mariña",
+            "Avda. Santiago nº 40",
+            "Avda. Santiago nº 90",
+            "Rúa Zaragoza",
+            "Rúa Estramonio",
+            "Rúa Manuel Lago",
+            "Praza de Covadonga"
+          ]
+        }
+      ]
+    },
+    {
+      "line_id": "L8",
+      "source_url": "https://servicios-especiales.avanzagrupo.com/ourense/linea-8",
+      "directions": [
+        {
+          "id": "outbound",
+          "label": "Ida",
+          "origin": "Intercambiador Alameda",
+          "destination": "Residencia",
+          "stops": [
+            "Intercambiador Alameda",
+            "Xoán XXIII nº 7",
+            "Parque San Lázaro",
+            "Curros Enríquez",
+            "Celso Emilio Ferreiro nº 42",
+            "Xoán de Novoa nº 7",
+            "Nuño de Ousende nº 136",
+            "Alfonso X o Sabio nº 15 (Milagrosa)",
+            "Nuño de Ousende nº 1",
+            "Rúa Canle",
+            "Rúa Fonte dos Caños",
+            "Rúa Ríos - Cruz. Cartelle",
+            "Rúa Fonte dos Caños",
+            "Rúa Canle",
+            "Emilia Pardo Bazán",
+            "San Francisco - Cemiterio",
+            "Serra Martiña - Parque",
+            "Serra Martiña - Pasarela",
+            "Rúa Antonio Nieves Conde 1",
+            "Rúa Antonio Nieves Conde 2",
+            "Rúa Ramón Puga nº 87",
+            "Residencia"
+          ]
+        },
+        {
+          "id": "inbound",
+          "label": "Volta",
+          "origin": "Residencia",
+          "destination": "Intercambiador Alameda",
+          "stops": [
+            "Residencia",
+            "Serra Martiña nº 32",
+            "San Francisco - Cemiterio",
+            "Emilia Pardo Bazán",
+            "Rúa Canle",
+            "Rúa Fonte dos Caños",
+            "Rúa Ríos - Cruz. Cartelle",
+            "Rúa Fonte dos Caños",
+            "Rúa Canle",
+            "Nuño de Ousende nº 4",
+            "Alfonso X o Sabio nº 18",
+            "Alfonso X o Sabio",
+            "Xoán de Novoa nº 2",
+            "Avda. Habana nº 87",
+            "Avda. Habana nº 69",
+            "Xoán XXIII (Abanca)",
+            "Progreso",
+            "Alameda",
+            "Intercambiador Alameda"
+          ]
+        }
+      ]
+    },
+    {
+      "line_id": "L14A",
+      "source_url": "https://servicios-especiales.avanzagrupo.com/ourense/linea-14a",
+      "service_type": "night_moucho_bus",
+      "directions": [
+        {
+          "id": "outbound",
+          "label": "Ida",
+          "origin": "Valdorregueiro",
+          "destination": "Universidade Laboral (Cuña)",
+          "stops": [
+            "Valdorregueiro",
+            "Valdorregueiro - Rúa Xestal",
+            "Valdorregueiro Cruz. Cudeiro",
+            "Avda. Santiago nº 176",
+            "Avda. Santiago nº 155",
+            "Avda. Santiago - Cruz. Oira",
+            "Avda. Santiago nº 83",
+            "Avda. Santiago nº 53",
+            "Praza da Mariña",
+            "I.E.S. 12 de Outubro (Vicente Risco)",
+            "Vicente Risco (Rotonda Av. Marín)",
+            "Ponte Nova",
+            "Curros Enríquez",
+            "Xoán XXIII (Abanca)",
+            "Progreso",
+            "Alameda",
+            "Xardín do Posío",
+            "Avda. Zamora nº 32",
+            "Avda. Zamora Cruz. Farixa",
+            "Avda. Zamora nº 122",
+            "Avda. Universidade",
+            "Universidade Laboral (Cuña)"
+          ]
+        },
+        {
+          "id": "inbound",
+          "label": "Volta",
+          "origin": "Universidade Laboral (Cuña)",
+          "destination": "Valdorregueiro Rúa Xestal",
+          "stops": [
+            "Universidade Laboral (Cuña)",
+            "Vasco Díaz Tanco",
+            "Avda. Zamora nº 111",
+            "Avda. Zamora Cruz. Farixa",
+            "Avda. Zamora nº 27",
+            "Xardín do Posío",
+            "Alameda",
+            "Xoán XXIII nº 7",
+            "Parque San Lázaro",
+            "Curros Enríquez",
+            "Vicente Risco",
+            "Parque da Ponte",
+            "Praza da Mariña",
+            "Avda. Santiago nº 40",
+            "Avda. Santiago nº 90",
+            "Avda. Santiago Cruz. Oira",
+            "Avda. Santiago nº 140",
+            "Avda. Santiago nº 170",
+            "Entrada Valdorregueiro",
+            "Valdorregueiro Rúa Xestal"
+          ]
+        }
+      ]
+    },
+    {
+      "line_id": "L14B",
+      "source_url": "https://servicios-especiales.avanzagrupo.com/ourense/linea-14b",
+      "service_type": "night_moucho_bus",
+      "directions": [
+        {
+          "id": "outbound",
+          "label": "Ida",
+          "origin": "Antiga Estación Autobús",
+          "destination": "Gardería Berrocás",
+          "stops": [
+            "Antiga Estación Autobús",
+            "Euloxio Gómez Franqueira",
+            "Estación Intermodal",
+            "Avda. das Caldas",
+            "I.E.S. 12 de Outubro",
+            "Vicente Risco",
+            "Ponte Nova",
+            "Curros Enríquez",
+            "Xoán XXIII (Abanca)",
+            "Progreso",
+            "Alameda",
+            "Xardín do Posío",
+            "Rúa da Coruña",
+            "Ramón Puga nº 14",
+            "Residencia",
+            "Ramón Puga nº 86",
+            "Carlos Velo",
+            "Rúa Antonio Román",
+            "Gardería Berrocás"
+          ]
+        },
+        {
+          "id": "inbound",
+          "label": "Volta",
+          "origin": "Gardería Berrocás",
+          "destination": "Antiga Estación Autobús",
+          "stops": [
+            "Gardería Berrocás",
+            "Carlos Velo",
+            "Ramón Puga nº 87",
+            "Residencia",
+            "José Cornide",
+            "Nosa Sra. da Saínza",
+            "Rúa da Coruña",
+            "Xardín do Posío",
+            "Alameda",
+            "Xoán XXIII nº 7",
+            "Parque San Lázaro",
+            "Curros Enríquez",
+            "Vicente Risco",
+            "Parque da Ponte",
+            "Xesús Pousa",
+            "Estación Intermodal",
+            "Euloxio Gómez Franqueira",
+            "Antiga Estación Autobús"
           ]
         }
       ]
