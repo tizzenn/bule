@@ -37,6 +37,18 @@ class UrbanRouteCatalogTest {
     }
 
     @Test
+    fun parsesOptionalServiceMetadata() {
+        val withMetadata = fixture.replace(
+            "\\"source_url\\": \\"https://example.org/l7\\"",
+            "\\"source_url\\": \\"https://example.org/l7\\", \\"service_type\\": \\"night_moucho_bus\\", \\"temporary_notice\\": \\"Diversion temporal\\""
+        )
+        val route = UrbanRouteCatalog.parse(withMetadata).routeFor("L7")!!
+
+        assertEquals("night_moucho_bus", route.serviceType)
+        assertEquals("Diversion temporal", route.temporaryNotice)
+    }
+
+    @Test
     fun rejectsDuplicateDirectionIds() {
         val duplicate = fixture.replace("\"id\": \"inbound\"", "\"id\": \"outbound\"")
         assertThrows(IllegalArgumentException::class.java) {
