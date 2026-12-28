@@ -22,7 +22,7 @@ O ficheiro `app/src/main/assets/ourense/urban-routes.json` contén 15 liñas con
 |---|---:|---:|---|
 | L1 | 21 | 20 | Diúrna |
 | L2 | 22 | 21 | Diúrna |
-| L3 | 51 | 51 | Diúrna |
+| L3 | 50 | 50 | Diúrna |
 | L4 | 33 | 35 | Diúrna |
 | L5 | 37 | 35 | Diúrna · desvío por obras publicado |
 | L6 | 39 | 33 | Diúrna |
@@ -37,15 +37,15 @@ O ficheiro `app/src/main/assets/ourense/urban-routes.json` contén 15 liñas con
 | L14B | 19 | 18 | Nocturna · Moucho Bus |
 | L16 | 30 | 31 | Diúrna |
 
-As secuencias proceden das fichas dinámicas oficiais de Avanza consultadas o 28-12-2026, complementadas para a L3 co aviso municipal do 25-05-2026 que amplía o percorrido pola Rúa da Rábeda ata o Hotel Auriense. A L3 incorpora tamén os horarios por tipo de día do folleto oficial (32 saídas por sentido en laborables, 19 en sábados e 12 en domingos/festivos). A saída laborable das 22:10 só chega ata Xardín do Posío. Non hai coordenadas nin tempos de paso por parada neste conxunto de datos. Para a L12 incorpóranse as 32 saídas laborables e a descrición do seu patrón; non se presenta como un itinerario continuo nin se extrapolan horarios a sábados, domingos ou festivos.
+As secuencias proceden das fichas dinámicas oficiais de Avanza consultadas o 28-12-2026, complementadas para a L3 co aviso municipal do 25-05-2026 que amplía o percorrido pola Rúa da Rábeda ata o Hotel Auriense. A L3 incorpora tamén os horarios por tipo de día do folleto oficial (32 saídas por sentido en laborables, 19 en sábados e 12 en domingos/festivos). A ficha dinámica oficial consultada o 28-12-2026 confirma 50 paradas por sentido e 32 saídas laborables por sentido. A saída laborable das 22:10 só chega ata Xardín do Posío. Non hai coordenadas nin tempos de paso por parada neste conxunto de datos. Para a L12 incorpóranse as 32 saídas laborables e a descrición do seu patrón; non se presenta como un itinerario continuo nin se extrapolan horarios a sábados, domingos ou festivos.
 
-As liñas 14A e 14B son servizos nocturnos Moucho Bus e non deben tratarse como liñas diúrnas. A ficha da L5 mostraba un aviso de desvío por obras na estrada do Seminario cando se consultou: a secuencia importada reflicte ese itinerario publicado e debe revisarse antes de presentala como percorrido normal. A ficha dinámica actual da liña 3 publica unha secuencia de ida e outra de volta, xa importadas. A L12 está modelada como expedicións e patróns separados, non como unha única ruta lineal.
+As liñas 14A e 14B son servizos nocturnos Moucho Bus e non deben tratarse como liñas diúrnas. A ficha da L5 mostraba un aviso de desvío por obras na estrada do Seminario cando se consultou: a secuencia importada reflicte ese itinerario publicado e debe revisarse antes de presentala como percorrido normal. A ficha dinámica actual da liña 3 publica 50 paradas por sentido; a secuencia foi sincronizada co listado dinámico, incluíndo a ampliación municipal pola Rúa da Rábeda e as dúas paradas anuladas. A L12 está modelada como expedicións e patróns separados, non como unha única ruta lineal.
 
 As fichas poden cambiar por avisos e desvíos temporais. A L12 tiña un aviso de desvíos para o 31-12-2026 na consulta do 28-12-2026. A aplicación oculta automaticamente este aviso a partir do 01-01-2027 mediante a súa data de caducidade. Antes de publicar unha versión estable hai que volver contrastar cada secuencia e documentar os avisos activos.
 
 ## Horarios
 
-A L2 incorpora as saídas completas de laborables, sábados e domingos/festivos do folleto oficial de Avanza publicado en abril de 2026. A L3 incorpora as saídas do folleto específico da liña, incluíndo os tres tipos de día; a ficha dinámica actual confirma 32 saídas laborables por sentido e ofrece selección de laborables, sábados e domingos/festivos. A ficha dinámica actual segue mostrando tres tipos de día e 32 saídas laborables, en concordancia co calendario importado. A L12 incorpora as 32 expedicións laborables publicadas coa súa descrición de patrón. As horas da L2 son saídas nas cabeceiras; as da L12 identifican expedicións e patróns. Ningunha delas representa tempos exactos de paso polas paradas intermedias. Non se incorporan aínda os horarios completos das outras liñas. Algúns PDF descargables dispoñibles teñen unha data de publicación anterior e non se consideran suficientes para afirmar que o calendario completo segue vixente.
+A L2 incorpora as saídas completas de laborables, sábados e domingos/festivos do folleto oficial de Avanza publicado en abril de 2026. A L3 incorpora as saídas do folleto específico da liña, incluíndo os tres tipos de día; a ficha dinámica actual confirma 32 saídas laborables por sentido e ofrece selección de laborables, sábados e domingos/festivos. A ficha dinámica actual confirma tres tipos de día e 32 saídas laborables por sentido. O folleto oficial descargable contén os horarios completos importados; a saída parcial das 22:10 debe manterse identificada como tal. A L12 incorpora as 32 expedicións laborables publicadas coa súa descrición de patrón. As horas da L2 son saídas nas cabeceiras; as da L12 identifican expedicións e patróns. Ningunha delas representa tempos exactos de paso polas paradas intermedias. Non se incorporan aínda os horarios completos das outras liñas. Algúns PDF descargables dispoñibles teñen unha data de publicación anterior e non se consideran suficientes para afirmar que o calendario completo segue vixente.
 
 O modelo conserva por separado laborables, sábados e domingos/festivos, así como a dirección asociada a cada saída. Cómpre revisar o folleto de abril de 2026 fronte ás fichas dinámicas antes dunha publicación estable e actualizar os datos cando Avanza modifique os calendarios.
 
@@ -71,11 +71,11 @@ mOUbil empregarase como contraste e posible fonte complementaria cando se confir
 - [x] 32 expedicións laborables da L12 con patróns separados e sen inventar unha ruta única.
 - [ ] Revisar e documentar as condicións de reutilización dos datos de Avanza.
 - [ ] Contrastar os percorridos importados cos avisos e co Concello/mOUbil.
-- [ ] Resolver a estrutura de ramais da liña 3.
+- [x] Resolver a discrepancia do listado de paradas da L3: 50 paradas por sentido segundo a ficha dinámica oficial; manter a saída parcial das 22:10 diferenciada.
 - [ ] Completar o calendario da L12 para sábados, domingos e festivos e contrastar a validez dos patróns.
 - [ ] Aclarar se existe a liña 15 e obter o seu percorrido se corresponde.
 - [x] Importar horarios da L2 por tipo de día desde o folleto oficial de abril de 2026; pendente de nova validación antes dunha versión estable.
-- [x] Importar horarios da L3 por tipo de día e incorporar a ampliación oficial pola Rúa da Rábeda; revisar os datos fronte á ficha dinámica antes dunha versión estable.
+- [x] Importar horarios da L3 por tipo de día e sincronizar as 50 paradas de cada sentido coa ficha dinámica oficial; revisar a vixencia do folleto antes dunha versión estable.
 - [ ] Importar expedicións completas e actuais das outras liñas por tipo de día.
 - [ ] Incorporar avisos e resolver cambios temporais.
 - [ ] Engadir coordenadas, mapa, busca de paradas e planificación de viaxes.
