@@ -1,8 +1,11 @@
 package gal.bule.app
 
+import android.content.Intent
+import android.net.Uri
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -19,6 +22,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
@@ -88,8 +92,11 @@ private fun BuleHome(lines: List<OfficialUrbanLine>) {
 
 @Composable
 private fun LineCard(line: OfficialUrbanLine) {
+    val context = LocalContext.current
     Card(
-        modifier = Modifier.fillMaxWidth(),
+        modifier = Modifier.fillMaxWidth().clickable {
+            context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(line.sourceUrl)))
+        },
         colors = CardDefaults.cardColors(containerColor = Color.White)
     ) {
         Row(
@@ -110,7 +117,7 @@ private fun LineCard(line: OfficialUrbanLine) {
             }
             Column {
                 Text(line.name, color = BuleInk, fontWeight = FontWeight.SemiBold, fontSize = 15.sp)
-                Text("Percorrido e horarios pendentes", color = Color.Gray, fontSize = 12.sp)
+                Text("Abrir ficha oficial · percorrido e horarios", color = Color.Gray, fontSize = 12.sp)
             }
         }
     }
