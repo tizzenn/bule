@@ -25,7 +25,7 @@ Bule non inventará expedicións nin horarios.
 
 ## Fontes iniciais en estudo
 
-- **Avanza Ourense:** información pública de liñas, paradas, percorridos, horarios e avisos.
+- **Avanza Ourense:** fonte pública inicial. O catálogo oficial das 16 liñas está incorporado; a extracción e validación de paradas, percorridos, horarios e avisos continúa.
 - **Xunta de Galicia / TPGAL / Bus.gal:** información de transporte público regular por estrada e servizos interurbanos.
 - **mOUbil / Concello de Ourense:** fonte potencial para datos urbanos, pendente de confirmar o acceso autorizado e as condicións de reutilización.
 
@@ -33,7 +33,7 @@ A integración de cada fonte estará condicionada á súa dispoñibilidade técn
 
 ## Estado do proxecto
 
-Fase inicial: definición da arquitectura, verificación das fontes de datos e preparación do colector. A aplicación Android e os datos de servizo aínda non se consideran listos para uso público.
+A aplicación xa mostra o catálogo oficial inicial das 16 liñas urbanas de Ourense. Os percorridos, paradas e horarios aínda están en proceso de importación e validación; non se considera lista para uso público.
 
 ## Arquitectura de datos
 
