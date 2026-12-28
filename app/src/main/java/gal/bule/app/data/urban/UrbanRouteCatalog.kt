@@ -74,7 +74,11 @@ data class UrbanRouteCatalog(
                                 val departureTime = trip.getString("departure_time")
                                 val pattern = trip.getString("pattern").trim()
                                 val dayType = trip.getString("day_type").trim()
-                                require(departureTime.matches(Regex("\\d{2}:\\d{2}")) && pattern.isNotBlank() && dayType.isNotBlank()) {
+                                val validTime = departureTime.length == 5 &&
+                                    departureTime[2] == ':' &&
+                                    departureTime.take(2).all(Char::isDigit) &&
+                                    departureTime.takeLast(2).all(Char::isDigit)
+                                require(validTime && pattern.isNotBlank() && dayType.isNotBlank()) {
                                     "A service trip must have a valid departure time and pattern"
                                 }
                                 add(UrbanServiceTrip(
