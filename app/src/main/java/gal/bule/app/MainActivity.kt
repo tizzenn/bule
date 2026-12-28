@@ -58,20 +58,20 @@ private fun BuleHome() {
                 Text("GAL", color = BuleRed, fontWeight = FontWeight.Bold)
             }
             Spacer(Modifier.height(28.dp))
-            Text("Atopa o teu autobús", color = BuleInk, fontSize = 22.sp, fontWeight = FontWeight.Bold)
+            Text("Ourense urbano", color = BuleInk, fontSize = 22.sp, fontWeight = FontWeight.Bold)\n            Spacer(Modifier.height(4.dp))\n            Text("Comezamos polo servizo urbano da cidade.", color = Color.DarkGray, fontSize = 14.sp)
             Spacer(Modifier.height(12.dp))
             Card(
                 modifier = Modifier.fillMaxWidth(),
                 colors = CardDefaults.cardColors(containerColor = Color.White)
             ) {
                 Column(Modifier.padding(18.dp)) {
-                    Text("Buscar liñas e paradas", fontWeight = FontWeight.SemiBold, fontSize = 17.sp)
+                    Text("Liñas e paradas de Ourense", fontWeight = FontWeight.SemiBold, fontSize = 17.sp)
                     Spacer(Modifier.height(6.dp))
-                    Text("A busca estará dispoñible cando integremos os primeiros datos verificados.", color = Color.Gray)
+                    Text("Estamos a preparar a importación dos datos oficiais de mOUbil e o contraste cos horarios públicos de Avanza.", color = Color.Gray)
                 }
             }
             Spacer(Modifier.height(24.dp))
-            Text("Cobertura inicial", color = BuleInk, fontSize = 19.sp, fontWeight = FontWeight.Bold)
+            Text("Primeira cobertura", color = BuleInk, fontSize = 19.sp, fontWeight = FontWeight.Bold)
             Spacer(Modifier.height(10.dp))
             LazyColumn(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 item { CoverageCard("Ourense", "Transporte urbano", "En preparación") }
